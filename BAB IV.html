@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bab IV: Penutup | Guru Madrasah</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --gold-light: #F4E8C1;
+            --emerald: #064E3B;
+            --emerald-dark: #022C22;
+            --charcoal: #1A1A1A;
+            --cream: #F9F7F2;
+            --white: #FFFFFF;
+            --shadow-soft: 0 10px 40px rgba(0, 0, 0, 0.08);
+            --shadow-luxury: 0 20px 60px rgba(6, 78, 59, 0.15);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--cream);
+            color: var(--charcoal);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            color: var(--emerald-dark);
+        }
+
+        .luxury-text {
+            font-family: 'Cinzel', serif;
+            color: var(--gold);
+            letter-spacing: 2px;
+        }
+
+        /* --- Navigation --- */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(249, 247, 242, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1.2rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .logo {
+            font-family: 'Cinzel', serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--emerald-dark);
+            text-decoration: none;
+        }
+
+        .logo span { color: var(--gold); }
+
+        .btn-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.6rem 1.5rem;
+            background: transparent;
+            color: var(--emerald-dark);
+            text-decoration: none;
+            font-family: 'Cinzel', serif;
+            font-weight: 600;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            border: 1px solid var(--emerald-dark);
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-back:hover {
+            background: var(--emerald-dark);
+            color: var(--gold);
+            border-color: var(--gold);
+        }
+
+        /* --- Header Section --- */
+        .chapter-header {
+            padding: 10rem 5% 4rem;
+            background: linear-gradient(135deg, var(--emerald-dark) 0%, var(--emerald) 100%);
+            color: var(--white);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .chapter-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d4af37' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .chapter-header h1 {
+            font-size: 3.5rem;
+            color: var(--gold-light);
+            margin-bottom: 1rem;
+            position: relative;
+        }
+
+        .chapter-header p {
+            font-size: 1.2rem;
+            font-weight: 300;
+            max-width: 700px;
+            margin: 0 auto;
+            opacity: 0.9;
+            position: relative;
+        }
+
+        /* --- Content Section --- */
+        .content-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 4rem 5%;
+        }
+
+        .closing-section {
+            background: var(--white);
+            border-radius: 8px;
+            padding: 3rem;
+            margin-bottom: 3rem;
+            box-shadow: var(--shadow-soft);
+            border-left: 4px solid var(--gold);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .closing-section:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-luxury);
+        }
+
+        .section-number {
+            font-family: 'Cinzel', serif;
+            font-size: 1rem;
+            color: var(--gold);
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .closing-section h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: var(--emerald-dark);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .closing-section h2 i {
+            color: var(--gold);
+            font-size: 1.6rem;
+        }
+
+        .closing-section p {
+            color: #555;
+            margin-bottom: 1.5rem;
+            text-align: justify;
+        }
+
+        /* --- Quote Box --- */
+        .quote-box {
+            background: linear-gradient(135deg, var(--cream) 0%, var(--gold-light) 100%);
+            padding: 2rem;
+            border-radius: 8px;
+            border-left: 5px solid var(--gold);
+            margin: 2rem 0;
+            position: relative;
+            font-style: italic;
+        }
+
+        .quote-box::before {
+            content: '\201C';
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            color: var(--gold);
+            position: absolute;
+            top: -10px;
+            left: 20px;
+            opacity: 0.5;
+        }
+
+        .quote-box p {
+            font-size: 1.1rem;
+            color: var(--emerald-dark);
+            padding-left: 2rem;
+            margin: 0;
+        }
+
+        .quote-box .quote-author {
+            display: block;
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            color: var(--gold);
+            font-style: normal;
+            font-weight: 600;
+            text-align: right;
+        }
+
+        /* --- Callout Box --- */
+        .callout-box {
+            background: var(--cream);
+            padding: 1.5rem 2rem;
+            border-radius: 8px;
+            border: 2px dashed var(--gold);
+            margin: 2rem 0;
+        }
+
+        .callout-box h4 {
+            color: var(--emerald);
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .callout-box h4 i {
+            color: var(--gold);
+        }
+
+        .callout-box ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .callout-box ul li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: #555;
+        }
+
+        .callout-box ul li::before {
+            content: '\f00c';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+            font-size: 0.8rem;
+        }
+
+        /* --- Synthesis Diagram --- */
+        .synthesis-diagram {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 3rem 0;
+            position: relative;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .synthesis-node {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+            font-weight: 600;
+            padding: 1.5rem;
+            box-shadow: var(--shadow-luxury);
+            transition: transform 0.3s ease;
+        }
+
+        .synthesis-node:hover {
+            transform: scale(1.05);
+        }
+
+        .synthesis-node i {
+            font-size: 2.5rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .synthesis-node h4 {
+            color: var(--gold-light);
+            font-size: 1rem;
+            margin-bottom: 0.3rem;
+            font-family: 'Cinzel', serif;
+        }
+
+        .synthesis-node p {
+            font-size: 0.8rem;
+            opacity: 0.9;
+            margin: 0;
+        }
+
+        .node-1 { background: linear-gradient(135deg, #D4AF37 0%, #B8941F 100%); }
+        .node-2 { background: linear-gradient(135deg, #064E3B 0%, #022C22 100%); }
+        .node-3 { background: linear-gradient(135deg, #064E3B 0%, #022C22 100%); }
+
+        .synthesis-center {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--gold) 0%, var(--emerald-dark) 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-weight: 700;
+            font-family: 'Cinzel', serif;
+            font-size: 1.1rem;
+            box-shadow: 0 0 30px rgba(212, 175, 55, 0.5);
+            text-align: center;
+            padding: 1rem;
+        }
+
+        .synthesis-center i {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* --- Roadmap --- */
+        .roadmap {
+            position: relative;
+            padding: 2rem 0;
+        }
+
+        .roadmap::before {
+            content: '';
+            position: absolute;
+            left: 50px;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: linear-gradient(to bottom, var(--gold), var(--emerald));
+        }
+
+        .roadmap-item {
+            position: relative;
+            padding-left: 100px;
+            margin-bottom: 2.5rem;
+        }
+
+        .roadmap-marker {
+            position: absolute;
+            left: 30px;
+            top: 0;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--gold) 0%, var(--emerald-dark) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-weight: 700;
+            font-family: 'Cinzel', serif;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .roadmap-content {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: var(--shadow-soft);
+            border-left: 3px solid var(--gold);
+        }
+
+        .roadmap-content h4 {
+            color: var(--emerald-dark);
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .roadmap-content .phase {
+            font-family: 'Cinzel', serif;
+            color: var(--gold);
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .roadmap-content p {
+            color: #555;
+            font-size: 0.95rem;
+            margin: 0;
+        }
+
+        /* --- Tables --- */
+        .table-container {
+            overflow-x: auto;
+            margin: 2rem 0;
+            border-radius: 8px;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .luxury-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--white);
+            font-size: 0.95rem;
+        }
+
+        .luxury-table thead {
+            background: linear-gradient(135deg, var(--emerald-dark) 0%, var(--emerald) 100%);
+            color: var(--gold-light);
+        }
+
+        .luxury-table th {
+            padding: 1.2rem 1rem;
+            text-align: left;
+            font-family: 'Cinzel', serif;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .luxury-table td {
+            padding: 1rem;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+            color: #444;
+            vertical-align: top;
+        }
+
+        .luxury-table tbody tr:hover {
+            background-color: var(--gold-light);
+            transition: background-color 0.3s ease;
+        }
+
+        .luxury-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .table-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: var(--emerald-dark);
+            margin: 2rem 0 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--gold);
+        }
+
+        /* --- Images --- */
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .image-card {
+            background: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+            transition: transform 0.3s ease;
+        }
+
+        .image-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .image-placeholder {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, var(--emerald) 0%, var(--emerald-dark) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold-light);
+            font-size: 3rem;
+        }
+
+        .image-caption {
+            padding: 1rem;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #666;
+            font-style: italic;
+        }
+
+        .featured-image {
+            width: 100%;
+            border-radius: 8px;
+            margin: 2rem 0;
+            box-shadow: var(--shadow-luxury);
+            overflow: hidden;
+        }
+
+        .featured-image-placeholder {
+            width: 100%;
+            height: 400px;
+            background: linear-gradient(135deg, var(--gold) 0%, var(--emerald) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 4rem;
+        }
+
+        /* --- Stakeholder Cards --- */
+        .stakeholder-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .stakeholder-card {
+            background: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .stakeholder-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-luxury);
+        }
+
+        .stakeholder-header {
+            background: linear-gradient(135deg, var(--emerald) 0%, var(--emerald-dark) 100%);
+            padding: 1.5rem;
+            text-align: center;
+            color: var(--white);
+        }
+
+        .stakeholder-header i {
+            font-size: 2.5rem;
+            color: var(--gold);
+            margin-bottom: 0.5rem;
+        }
+
+        .stakeholder-header h3 {
+            color: var(--gold-light);
+            font-size: 1.2rem;
+            margin: 0;
+        }
+
+        .stakeholder-body {
+            padding: 1.5rem;
+        }
+
+        .stakeholder-body h4 {
+            color: var(--emerald);
+            font-size: 1rem;
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .stakeholder-body h4 i {
+            color: var(--gold);
+            font-size: 0.9rem;
+        }
+
+        .stakeholder-body ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .stakeholder-body ul li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+            color: #555;
+        }
+
+        .stakeholder-body ul li::before {
+            content: '\f00c';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+            font-size: 0.7rem;
+        }
+
+        /* --- References Section --- */
+        .references-section {
+            background: var(--white);
+            padding: 3rem;
+            border-radius: 8px;
+            margin-top: 3rem;
+            box-shadow: var(--shadow-soft);
+            border-top: 4px solid var(--gold);
+        }
+
+        .references-section h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            color: var(--emerald-dark);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .reference-list {
+            list-style: none;
+            counter-reset: ref-counter;
+        }
+
+        .reference-list li {
+            counter-increment: ref-counter;
+            padding-left: 2.5rem;
+            position: relative;
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #444;
+        }
+
+        .reference-list li::before {
+            content: "[" counter(ref-counter) "]";
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+            font-weight: 600;
+            font-family: 'Cinzel', serif;
+        }
+
+        /* --- Final Message --- */
+        .final-message {
+            background: linear-gradient(135deg, var(--emerald-dark) 0%, var(--emerald) 100%);
+            color: var(--white);
+            padding: 4rem 3rem;
+            border-radius: 8px;
+            text-align: center;
+            margin: 3rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .final-message::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d4af37' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .final-message h2 {
+            color: var(--gold-light);
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            position: relative;
+        }
+
+        .final-message p {
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: 0 auto 1.5rem;
+            opacity: 0.95;
+            position: relative;
+        }
+
+        .final-message .signature {
+            font-family: 'Cinzel', serif;
+            color: var(--gold);
+            font-size: 1.2rem;
+            margin-top: 2rem;
+            position: relative;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background: var(--emerald-dark);
+            color: var(--cream);
+            text-align: center;
+            padding: 3rem 5%;
+            margin-top: 4rem;
+        }
+
+        footer .footer-logo {
+            font-family: 'Cinzel', serif;
+            font-size: 1.5rem;
+            color: var(--gold);
+            margin-bottom: 1rem;
+        }
+
+        footer p {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            margin-bottom: 0.5rem;
+        }
+
+        footer a {
+            color: var(--gold-light);
+            text-decoration: none;
+        }
+
+        /* --- Animation --- */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* --- Responsive --- */
+        @media (max-width: 768px) {
+            .chapter-header h1 { font-size: 2.5rem; }
+            .closing-section { padding: 1.5rem; }
+            .synthesis-node { width: 150px; height: 150px; }
+            .synthesis-center { width: 140px; height: 140px; font-size: 0.9rem; }
+            .roadmap::before { left: 30px; }
+            .roadmap-item { padding-left: 70px; }
+            .roadmap-marker { left: 10px; width: 35px; height: 35px; }
+            .luxury-table { font-size: 0.85rem; }
+            .luxury-table th, .luxury-table td { padding: 0.8rem 0.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html" class="logo">GURU <span>MADRASAH</span></a>
+        <a href="index.html" class="btn-back">
+            <i class="fas fa-arrow-left"></i> KEMBALI KE BERANDA
+        </a>
+    </nav>
+
+    <!-- Chapter Header -->
+    <header class="chapter-header">
+        <p class="luxury-text" style="color: var(--gold-light); opacity: 0.8;">BAB KEEMPAT</p>
+        <h1>Penutup</h1>
+        <p>Sintesis reflektif dan rekomendasi strategis menuju transformasi guru madrasah yang profesional, inovatif, dan transformatif di era digital.</p>
+    </header>
+
+    <!-- Main Content -->
+    <main class="content-container">
+
+        <!-- Featured Image -->
+        <div class="featured-image fade-in">
+            <div class="featured-image-placeholder">
+                <i class="fas fa-flag-checkered"></i>
+            </div>
+        </div>
+        <p style="text-align: center; font-style: italic; color: #666; margin-bottom: 3rem;">Gambar 4.1: Penutup — Titik Awal Transformasi Pendidikan Madrasah</p>
+
+        <!-- Pengantar Bab Penutup -->
+        <div class="closing-section fade-in">
+            <h2><i class="fas fa-scroll"></i> Pengantar Bab Penutup</h2>
+            <p>Setelah menjelajahi tiga bab sebelumnya yang membahas <strong>Guru Merdeka</strong>, <strong>Kompetensi Guru Madrasah</strong>, dan <strong>Penguasaan Media Pembelajaran</strong>, tibalah kita pada bab penutup yang berfungsi sebagai <strong>simpul sintesis</strong> dari keseluruhan gagasan yang telah dipaparkan. Bab ini bukan sekadar ringkasan, melainkan sebuah <strong>refleksi argumentatif</strong> yang menghubungkan ketiga pilar utama menjadi satu ekosistem pendidikan yang utuh.</p>
+
+            <p>Argumen sentral buku ini adalah bahwa <strong>guru madrasah profesional tidak dapat dibangun secara parsial</strong>. Keunggulan pedagogis tanpa integritas kepribadian akan kehilangan ruh. Kompetensi sosial tanpa penguasaan teknologi akan tertinggal zaman. Dan penguasaan media tanpa fondasi konten yang kuat akan menjadi kosong makna. Oleh karena itu, bab ini akan menyintesiskan ketiga dimensi tersebut menjadi satu kerangka holistik yang dapat diimplementasikan secara praktis.</p>
+
+            <div class="quote-box">
+                <p>Pendidikan bukan tentang mengisi ember, melainkan menyalakan api. Dan guru madrasah adalah penjaga api itu — api yang menerangi akal, menghangatkan hati, dan membimbing jiwa menuju ridha Ilahi.</p>
+                <span class="quote-author">— Adaptasi dari William Butler Yeats</span>
+            </div>
+        </div>
+
+        <!-- KESIMPULAN -->
+        <article class="closing-section fade-in">
+            <span class="section-number">BAGIAN A</span>
+            <h2><i class="fas fa-layer-group"></i> Kesimpulan: Sintesis Holistik</h2>
+            
+            <p>Kesimpulan buku ini bukan merupakan penjumlahan mekanis dari ketiga bab sebelumnya, melainkan <strong>integrasi organik</strong> yang menghasilkan pemahaman baru tentang esensi guru madrasah profesional. Melalui proses refleksi mendalam, dapat disintesiskan bahwa transformasi guru madrasah memerlukan <strong>tiga pilar yang saling menopang</strong> secara simultan dan berkelanjutan.</p>
+
+            <!-- Synthesis Diagram -->
+            <div class="synthesis-diagram">
+                <div class="synthesis-node node-1">
+                    <i class="fas fa-dove"></i>
+                    <h4>BAB I</h4>
+                    <p>Guru Merdeka</p>
+                </div>
+                <div class="synthesis-center">
+                    <i class="fas fa-mosque"></i>
+                    <span>GURU MADRASAH PROFESIONAL</span>
+                </div>
+                <div class="synthesis-node node-2">
+                    <i class="fas fa-award"></i>
+                    <h4>BAB II</h4>
+                    <p>Kompetensi Guru</p>
+                </div>
+                <div class="synthesis-node node-3">
+                    <i class="fas fa-laptop-code"></i>
+                    <h4>BAB III</h4>
+                    <p>Media Pembelajaran</p>
+                </div>
+            </div>
+
+            <h3 class="table-title">1. Sintesis Pilar Pertama: Guru Merdeka sebagai Ruh Pendidikan</h3>
+            <p>Bab I menegaskan bahwa <strong>Guru Merdeka adalah fondasi filosofis</strong> dari seluruh transformasi pendidikan. Guru yang merdeka bukan berarti bebas dari aturan, melainkan <strong>merdeka dari keterbatasan mindset</strong> yang membelenggu kreativitas dan inovasi. Enam dimensi guru merdeka — mengajar dengan bahagia, mendidik dengan menyenangkan, menjadi hebat dan inovatif, terdepan dan kreatif, menjadi teladan dan idola, serta bertanggung jawab dan profesional — membentuk <strong>ekosistem internal</strong> yang menjadi motor penggerak perubahan.</p>
+
+            <div class="callout-box">
+                <h4><i class="fas fa-lightbulb"></i> Argumen Kritis</h4>
+                <p>Guru yang tidak bahagia tidak akan mampu membahagiakan siswanya. Guru yang tidak merdeka secara internal tidak akan mampu memerdekan siswanya. Oleh karena itu, <strong>transformasi pendidikan harus dimulai dari transformasi diri guru</strong> — bukan sebaliknya.</p>
+            </div>
+
+            <h3 class="table-title">2. Sintesis Pilar Kedua: Kompetensi sebagai Fondasi Profesional</h3>
+            <p>Bab II mengukuhkan bahwa <strong>empat kompetensi guru</strong> — pedagogis, kepribadian, sosial, dan profesional — bukan sekadar persyaratan administratif, melainkan <strong>standar eksistensial</strong> yang membedakan guru profesional dari sekadar pengajar. Keempat kompetensi ini saling terkait erat: kompetensi pedagogis tanpa kepribadian yang mantap akan kehilangan wibawa; kompetensi sosial tanpa profesionalisme akan kehilangan substansi; dan kompetensi profesional tanpa pedagogi yang baik akan gagal mentransfer ilmu.</p>
+
+            <div class="table-container">
+                <table class="luxury-table">
+                    <thead>
+                        <tr>
+                            <th>Kompetensi</th>
+                            <th>Fungsi dalam Ekosistem</th>
+                            <th>Dampak jika Lemah</th>
+                            <th>Hubungan dengan Pilar Lain</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Pedagogis</strong></td>
+                            <td>Mengelola proses pembelajaran</td>
+                            <td>Pembelajaran tidak efektif, siswa tidak berkembang</td>
+                            <td>Memerlukan kepribadian mantap dan konten yang kuat</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Kepribadian</strong></td>
+                            <td>Membangun keteladanan</td>
+                            <td>Hilangnya wibawa dan kepercayaan siswa</td>
+                            <td>Menjadi fondasi bagi ketiga kompetensi lainnya</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Sosial</strong></td>
+                            <td>Membangun kolaborasi</td>
+                            <td>Isolasi profesional, pembelajaran tidak kontekstual</td>
+                            <td>Memperluas dampak pedagogi ke masyarakat</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Profesional</strong></td>
+                            <td>Menguasai substansi keilmuan</td>
+                            <td>Miskonsepsi, kedangkalan materi</td>
+                            <td>Memberikan kedalaman pada pedagogi dan kepribadian</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 class="table-title">3. Sintesis Pilar Ketiga: Media Pembelajaran sebagai Enabler Transformasi</h3>
+            <p>Bab III menegaskan bahwa <strong>penguasaan media pembelajaran bukan pilihan, melainkan keharusan</strong> di era digital. Namun, media hanyalah alat — <strong>guru adalah jiwanya</strong>. Framework TPACK yang telah dibahas menunjukkan bahwa integrasi teknologi yang bermakna memerlukan keseimbangan antara pengetahuan teknologi, pedagogi, dan konten. Guru madrasah yang menguasai media bukan hanya mampu menggunakan teknologi, tetapi mampu <strong>mentransformasikannya menjadi pengalaman belajar yang spiritual, intelektual, dan emosional</strong>.</p>
+
+            <div class="quote-box">
+                <p>Media pembelajaran yang paling canggih sekalipun tidak akan mampu menggantikan sentuhan hati seorang guru. Namun, guru yang menguasai media akan mampu memperluas jangkauan sentuhan hatinya hingga ke pelosok dunia digital.</p>
+                <span class="quote-author">— Sintesis Penulis</span>
+            </div>
+
+            <h3 class="table-title">4. Sintesis Akhir: Ekosistem Guru Madrasah Profesional</h3>
+            <p>Dari ketiga pilar tersebut, dapat disintesiskan bahwa <strong>guru madrasah profesional adalah guru yang merdeka secara internal, kompeten secara profesional, dan adaptif secara teknologis</strong>. Ketiga dimensi ini tidak dapat dipisahkan — seperti tiga kaki sebuah tripod, jika satu lemah, maka keseluruhan akan runtuh. Oleh karena itu, pengembangan guru madrasah harus dilakukan secara <strong>holistik, sistematis, dan berkelanjutan</strong>.</p>
+
+            <div class="callout-box">
+                <h4><i class="fas fa-star"></i> Tesis Utama Buku Ini</h4>
+                <p><strong>"Guru madrasah profesional adalah guru yang mampu menjembatani tradisi keilmuan Islam dengan modernitas teknologi, mengintegrasikan nilai-nilai spiritual dengan kompetensi intelektual, dan menciptakan pembelajaran yang membahagiakan siswa sekaligus mendekatkan mereka kepada Sang Pencipta."</strong></p>
+            </div>
+        </article>
+
+        <!-- SARAN -->
+        <article class="closing-section fade-in">
+            <span class="section-number">BAGIAN B</span>
+            <h2><i class="fas fa-compass"></i> Saran: Rekomendasi Strategis</h2>
+            
+            <p>Berdasarkan sintesis kesimpulan di atas, penulis menyampaikan <strong>rekomendasi strategis</strong> yang ditujukan kepada berbagai pemangku kepentingan (stakeholders) dalam ekosistem pendidikan madrasah. Saran-saran ini disusun secara <strong>praktis, terukur, dan actionable</strong> agar dapat diimplementasikan secara bertahap.</p>
+
+            <!-- Stakeholder Grid -->
+            <div class="stakeholder-grid">
+                <div class="stakeholder-card">
+                    <div class="stakeholder-header">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                        <h3>Untuk Guru</h3>
+                    </div>
+                    <div class="stakeholder-body">
+                        <h4><i class="fas fa-bullseye"></i> Langkah Praktis</h4>
+                        <ul>
+                            <li>Mulailah dari refleksi diri: evaluasi keempat kompetensi secara berkala</li>
+                            <li>Kuasai minimal 4 jenis media pembelajaran secara bertahap</li>
+                            <li>Bangun komunitas belajar dengan rekan sejawat (MGMP/KKG)</li>
+                            <li>Terapkan prinsip TPACK dalam setiap perencanaan pembelajaran</li>
+                            <li>Jadilah pembelajar sepanjang hayat — ikuti minimal 2 pelatihan per tahun</li>
+                            <li>Dokumentasikan praktik baik dan bagikan kepada komunitas</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="stakeholder-card">
+                    <div class="stakeholder-header">
+                        <i class="fas fa-user-tie"></i>
+                        <h3>Untuk Kepala Madrasah</h3>
+                    </div>
+                    <div class="stakeholder-body">
+                        <h4><i class="fas fa-bullseye"></i> Langkah Praktis</h4>
+                        <ul>
+                            <li>Ciptakan iklim sekolah yang mendukung inovasi dan kreativitas guru</li>
+                            <li>Alokasikan anggaran untuk pengembangan kompetensi guru</li>
+                            <li>Sediakan infrastruktur teknologi minimal (WiFi, perangkat, LMS)</li>
+                            <li>Bangun budaya kolaborasi melalui komunitas praktisi internal</li>
+                            <li>Apresiasi guru inovatif melalui penghargaan internal</li>
+                            <li>Lakukan supervisi akademik yang konstruktif, bukan administratif</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="stakeholder-card">
+                    <div class="stakeholder-header">
+                        <i class="fas fa-landmark"></i>
+                        <h3>Untuk Pemerintah (Kemenag)</h3>
+                    </div>
+                    <div class="stakeholder-body">
+                        <h4><i class="fas fa-bullseye"></i> Langkah Praktis</h4>
+                        <ul>
+                            <li>Perkuat program pelatihan TPACK untuk guru madrasah secara masif</li>
+                            <li>Kembangkan platform berbagi media pembelajaran nasional</li>
+                            <li>Berikan insentif bagi guru inovatif di daerah 3T</li>
+                            <li>Perluas akses infrastruktur digital ke madrasah pelosok</li>
+                            <li>Revitalisasi program sertifikasi guru dengan penekanan pada kompetensi digital</li>
+                            <li>Fasilitasi riset dan pengembangan media pembelajaran berbasis kearifan lokal</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="stakeholder-card">
+                    <div class="stakeholder-header">
+                        <i class="fas fa-university"></i>
+                        <h3>Untuk LPTK/PTK</h3>
+                    </div>
+                    <div class="stakeholder-body">
+                        <h4><i class="fas fa-bullseye"></i> Langkah Praktis</h4>
+                        <ul>
+                            <li>Integrasikan TPACK dalam kurikulum pendidikan guru</li>
+                            <li>Perkuat mata kuliah praktik pengalaman mengajar dengan pendekatan digital</li>
+                            <li>Kembangkan kemitraan dengan madrasah untuk magang yang bermakna</li>
+                            <li>Libatkan guru madrasah inovatif sebagai narasumber tamu</li>
+                            <li>Lakukan riset kolaboratif tentang penerapan media pembelajaran di madrasah</li>
+                            <li>Terbitkan jurnal khusus tentang pendidikan madrasah</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="stakeholder-card">
+                    <div class="stakeholder-header">
+                        <i class="fas fa-users"></i>
+                        <h3>Untuk Masyarakat & Orang Tua</h3>
+                    </div>
+                    <div class="stakeholder-body">
+                        <h4><i class="fas fa-bullseye"></i> Langkah Praktis</h4>
+                        <ul>
+                            <li>Berikan apresiasi dan dukungan moral kepada guru madrasah</li>
+                            <li>Libatkan diri dalam program sekolah secara konstruktif</li>
+                            <li>Dukung penggunaan teknologi untuk pembelajaran di rumah</li>
+                            <li>Bangun komunikasi yang baik dengan guru tentang perkembangan anak</li>
+                            <li>Hindari membandingkan madrasah dengan sekolah lain secara tidak sehat</li>
+                            <li>Jadilah mitra guru dalam mendidik karakter anak</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="stakeholder-card">
+                    <div class="stakeholder-header">
+                        <i class="fas fa-building"></i>
+                        <h3>Untuk Organisasi Profesi</h3>
+                    </div>
+                    <div class="stakeholder-body">
+                        <h4><i class="fas fa-bullseye"></i> Langkah Praktis</h4>
+                        <ul>
+                            <li>Perkuat peran PGRI/ORGURI sebagai wadah pengembangan profesi</li>
+                            <li>Adakan konferensi tahunan tentang inovasi pembelajaran madrasah</li>
+                            <li>Bangun platform digital untuk berbagi praktik baik antarguru</li>
+                            <li>Lobby kebijakan untuk peningkatan kesejahteraan guru madrasah</li>
+                            <li>Fasilitasi sertifikasi kompetensi digital bagi anggota</li>
+                            <li>Jalin kemitraan dengan organisasi internasional untuk pertukaran pengetahuan</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Roadmap Implementasi -->
+            <h3 class="table-title">Roadmap Implementasi: Transformasi Bertahap</h3>
+            <p>Transformasi guru madrasah tidak dapat terjadi dalam semalam. Diperlukan <strong>roadmap yang realistis dan bertahap</strong> dengan target yang terukur. Berikut adalah usulan roadmap implementasi dalam tiga fase:</p>
+
+            <div class="roadmap">
+                <div class="roadmap-item fade-in">
+                    <div class="roadmap-marker">1</div>
+                    <div class="roadmap-content">
+                        <span class="phase">FASE 1 — JANGKA PENDEK (1-2 TAHUN)</span>
+                        <h4>Fondasi dan Kesadaran</h4>
+                        <p><strong>Fokus:</strong> Membangun kesadaran dan fondasi dasar.</p>
+                        <p><strong>Target:</strong> 100% guru madrasah memahami konsep Guru Merdeka dan TPACK. Minimal 50% guru menguasai 2 jenis media pembelajaran dasar (presentasi interaktif dan video pembelajaran).</p>
+                        <p><strong>Aksi Kunci:</strong> Pelatihan massal, pembentukan komunitas belajar, penyediaan infrastruktur dasar.</p>
+                    </div>
+                </div>
+
+                <div class="roadmap-item fade-in">
+                    <div class="roadmap-marker">2</div>
+                    <div class="roadmap-content">
+                        <span class="phase">FASE 2 — JANGKA MENENGAH (3-5 TAHUN)</span>
+                        <h4>Penguatan dan Implementasi</h4>
+                        <p><strong>Fokus:</strong> Memperkuat kompetensi dan implementasi praktis.</p>
+                        <p><strong>Target:</strong> 75% guru menguasai minimal 4 jenis media pembelajaran dan menerapkan TPACK secara konsisten. Terbentuknya 1000 guru inovatif per tahun yang menghasilkan media pembelajaran orisinal.</p>
+                        <p><strong>Aksi Kunci:</strong> Program mentoring, kompetisi inovasi nasional, penerbitan buku praktik baik, penguatan MGMP digital.</p>
+                    </div>
+                </div>
+
+                <div class="roadmap-item fade-in">
+                    <div class="roadmap-marker">3</div>
+                    <div class="roadmap-content">
+                        <span class="phase">FASE 3 — JANGKA PANJANG (5-10 TAHUN)</span>
+                        <h4>Transformasi dan Keunggulan</h4>
+                        <p><strong>Fokus:</strong> Mencapai transformasi menyeluruh dan keunggulan global.</p>
+                        <p><strong>Target:</strong> Madrasah Indonesia menjadi rujukan pendidikan Islam berbasis teknologi di tingkat global. 100% guru madrasah memiliki kompetensi digital yang mumpuni dan menghasilkan inovasi yang diakui internasional.</p>
+                        <p><strong>Aksi Kunci:</strong> Kolaborasi internasional, riset lanjutan, pembangunan pusat keunggulan (center of excellence), diplomasi pendidikan Islam.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="table-title">Matriks Prioritas Implementasi</h3>
+            <div class="table-container">
+                <table class="luxury-table">
+                    <thead>
+                        <tr>
+                            <th>Prioritas</th>
+                            <th>Program</th>
+                            <th>Target Sasaran</th>
+                            <th>Indikator Keberhasilan</th>
+                            <th>Estimasi Waktu</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Tinggi</strong></td>
+                            <td>Pelatihan TPACK Nasional</td>
+                            <td>Seluruh guru madrasah</td>
+                            <td>90% guru memahami dan menerapkan TPACK</td>
+                            <td>2 tahun</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Tinggi</strong></td>
+                            <td>Infrastruktur Digital Dasar</td>
+                            <td>Madrasah di daerah 3T</td>
+                            <td>100% madrasah memiliki akses internet stabil</td>
+                            <td>3 tahun</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Sedang</strong></td>
+                            <td>Platform Berbagi Media</td>
+                            <td>Komunitas guru nasional</td>
+                            <td>50.000+ media pembelajaran terunggah</td>
+                            <td>1 tahun</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Sedang</strong></td>
+                            <td>Program Guru Inovatif</td>
+                            <td>Guru teladan per wilayah</td>
+                            <td>1000 guru inovatif per tahun</td>
+                            <td>Berkelanjutan</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Rendah</strong></td>
+                            <td>Riset Kolaboratif Internasional</td>
+                            <td>Akademisi dan praktisi</td>
+                            <td>100 publikasi internasional per tahun</td>
+                            <td>5 tahun</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="callout-box">
+                <h4><i class="fas fa-exclamation-triangle"></i> Tantangan dan Mitigasi</h4>
+                <ul>
+                    <li><strong>Tantangan:</strong> Resistensi terhadap perubahan dari guru senior. <strong>Mitigasi:</strong> Pendekatan persuasif dan pendampingan personal oleh guru muda yang melek teknologi.</li>
+                    <li><strong>Tantangan:</strong> Keterbatasan anggaran di madrasah kecil. <strong>Mitigasi:</strong> Prioritaskan media sederhana dan gratis, manfaatkan kolaborasi dengan pihak ketiga.</li>
+                    <li><strong>Tantangan:</strong> Kesenjangan digital antara kota dan desa. <strong>Mitigasi:</strong> Program afirmatif khusus untuk madrasah di daerah 3T dengan dukungan infrastruktur khusus.</li>
+                    <li><strong>Tantangan:</strong> Beban administrasi guru yang tinggi. <strong>Mitigasi:</strong> Digitalisasi administrasi untuk membebaskan waktu guru untuk fokus pada pembelajaran.</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- Refleksi Penutup -->
+        <article class="closing-section fade-in">
+            <span class="section-number">BAGIAN C</span>
+            <h2><i class="fas fa-heart"></i> Refleksi Penutup: Sebuah Pesan untuk Guru Madrasah</h2>
+            
+            <p>Sebagai penutup buku ini, izinkan penulis menyampaikan sebuah refleksi pribadi yang lahir dari pengamatan panjang terhadap dunia pendidikan madrasah. Di tengah dinamika perubahan zaman yang begitu cepat, <strong>guru madrasah memegang peran yang sangat strategis</strong> — bukan hanya sebagai pengajar, tetapi sebagai <strong>penjaga nilai, pembentuk karakter, dan penghubung antara tradisi keilmuan Islam dengan tantangan masa depan</strong>.</p>
+
+            <p>Setiap guru yang membaca buku ini adalah <strong>agen perubahan</strong> yang memiliki potensi untuk mentransformasi tidak hanya kelasnya, tetapi juga komunitasnya, dan pada akhirnya, peradabannya. Jangan pernah meremehkan dampak kecil yang Anda lakukan setiap hari — karena dari tangan-andalah generasi emas madrasah akan lahir.</p>
+
+            <div class="image-gallery">
+                <div class="image-card">
+                    <div class="image-placeholder">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <div class="image-caption">Gambar 4.2: Setiap guru adalah penanam benih peradaban</div>
+                </div>
+                <div class="image-card">
+                    <div class="image-placeholder">
+                        <i class="fas fa-mosque"></i>
+                    </div>
+                    <div class="image-caption">Gambar 4.3: Madrasah sebagai pusat peradaban Islam</div>
+                </div>
+                <div class="image-card">
+                    <div class="image-placeholder">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <div class="image-caption">Gambar 4.4: Guru madrasah sebagai duta peradaban global</div>
+                </div>
+            </div>
+
+            <div class="quote-box">
+                <p>Wahai guru madrasah, engkau bukanlah sekadar pengajar — engkau adalah pewaris para nabi, penjaga api ilmu, dan pembimbing jiwa menuju cahaya Ilahi. Setiap kata yang kau ucapkan, setiap ilmu yang kau ajarkan, setiap senyum yang kau berikan, akan menjadi saksi di hadapan Allah SWT. Maka, ajarkanlah dengan hati, didiklah dengan cinta, dan transformasikanlah dengan dedikasi.</p>
+                <span class="quote-author">— Pesan Penulis untuk Seluruh Guru Madrasah Indonesia</span>
+            </div>
+        </article>
+
+        <!-- Final Message -->
+        <div class="final-message fade-in">
+            <h2>Terima Kasih</h2>
+            <p>Terima kasih telah membaca buku <strong>"Guru Madrasah"</strong> hingga halaman terakhir ini. Semoga buku ini tidak hanya menjadi bacaan, tetapi juga <strong>inspirasi dan panduan praktis</strong> dalam perjalanan Anda sebagai guru madrasah profesional.</p>
+            <p>Perjalanan transformasi pendidikan madrasah adalah perjalanan panjang yang memerlukan <strong>kesabaran, ketekunan, dan kolaborasi</strong>. Mari kita berjalan bersama, bahu-membahu, menuju madrasah yang lebih baik, Indonesia yang lebih maju, dan peradaban yang lebih gemilang.</p>
+            <p class="signature">— Indra Jaya</p>
+        </div>
+
+        <!-- References Section -->
+        <section class="references-section fade-in">
+            <h2><i class="fas fa-book"></i> Daftar Referensi</h2>
+            <ol class="reference-list">
+                <li>Fullan, M. (2016). <em>The New Meaning of Educational Change</em> (5th ed.). New York: Teachers College Press.</li>
+                <li>Hargreaves, A., & Fullan, M. (2020). <em>Professional Capital after the Pandemic</em>. Journal of Professional Capital and Community, 5(3/4), 321-336.</li>
+                <li>UNESCO. (2021). <em>Reimagining Our Futures Together: A New Social Contract for Education</em>. Paris: UNESCO Publishing.</li>
+                <li>World Economic Forum. (2020). <em>Schools of the Future: Defining New Models of Education for the Fourth Industrial Revolution</em>. Geneva: WEF.</li>
+                <li>Kemenag RI. (2022). <em>Roadmap Pengembangan Pendidikan Madrasah 2025-2045</em>. Jakarta: Direktorat Jenderal Pendidikan Islam.</li>
+                <li>Darling-Hammond, L., et al. (2017). <em>Effective Teacher Professional Development</em>. Palo Alto: Learning Policy Institute.</li>
+                <li>Hattie, J. (2012). <em>Visible Learning for Teachers: Maximizing Impact on Learning</em>. London: Routledge.</li>
+                <li>OECD. (2019). <em>TALIS 2018 Results: Teachers and School Leaders as Lifelong Learners</em>. Paris: OECD Publishing.</li>
+                <li>Muhaimin. (2021). <em>Masa Depan Pendidikan Islam di Indonesia: Tantangan dan Peluang</em>. Yogyakarta: Pustaka Pelajar.</li>
+                <li>Nata, H. Abuddin. (2018). <em>Perspektif Islam tentang Strategi Pembelajaran</em>. Jakarta: Kencana Prenada Media Group.</li>
+                <li>Shaleh, Abdul Rahman. (2020). <em>Reformasi Pendidikan Islam di Indonesia</em>. Jakarta: Rajawali Pers.</li>
+                <li>Zuhdi, Muh. (2019). <em>Rekonstruksi Pendidikan Islam: Dari Paradigma Pengembangan, Manajerial Kelembagaan, hingga Kelas Pembelajaran</em>. Yogyakarta: Ar-Ruzz Media.</li>
+                <li>Asbari, M., et al. (2020). <em>Effect of Digital Literacy on Teacher Performance during the COVID-19 Pandemic</em>. Journal of Education and Learning, 9(3), 1-10.</li>
+                <li>Dirjen Pendis Kemenag RI. (2023). <em>Modul Pengembangan Keprofesian Berkelanjutan untuk Guru Madrasah</em>. Jakarta: Direktorat KSKK Madrasah.</li>
+                <li>Schwab, K. (2017). <em>Shaping the Future of the Fourth Industrial Revolution</em>. London: Penguin Books.</li>
+            </ol>
+        </section>
+
+        <!-- Navigation Back to Home -->
+        <div style="text-align: center; margin-top: 4rem; padding: 2rem; background: var(--white); border-radius: 8px; box-shadow: var(--shadow-soft);">
+            <p class="luxury-text" style="margin-bottom: 1rem;">AKHIR PERJALANAN</p>
+            <p style="color: #666; margin-bottom: 1.5rem; font-style: italic;">Anda telah menyelesaikan seluruh bab buku "Guru Madrasah". Terima kasih telah membaca.</p>
+            <a href="index.html" class="btn-back" style="background: var(--emerald-dark); color: var(--gold-light); border: none; padding: 1rem 2.5rem; font-size: 1rem;">
+                <i class="fas fa-home" style="margin-right: 8px;"></i> KEMBALI KE BERANDA
+            </a>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-logo">GURU MADRASAH</div>
+        <p>Ditulis oleh <strong>Indra Jaya</strong></p>
+        <p>Hubungi Penulis: <a href="mailto:indra75jaya@gmail.com">indra75jaya@gmail.com</a></p>
+        <br>
+        <p style="font-size: 0.8rem; opacity: 0.6;">&copy; 2026 Indra Jaya. Hak Cipta Dilindungi Undang-Undang.</p>
+    </footer>
+
+    <!-- Script untuk Animasi Scroll -->
+    <script>
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

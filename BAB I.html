@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bab I: Guru Merdeka | Guru Madrasah</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --gold-light: #F4E8C1;
+            --emerald: #064E3B;
+            --emerald-dark: #022C22;
+            --charcoal: #1A1A1A;
+            --cream: #F9F7F2;
+            --white: #FFFFFF;
+            --shadow-soft: 0 10px 40px rgba(0, 0, 0, 0.08);
+            --shadow-luxury: 0 20px 60px rgba(6, 78, 59, 0.15);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--cream);
+            color: var(--charcoal);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            color: var(--emerald-dark);
+        }
+
+        .luxury-text {
+            font-family: 'Cinzel', serif;
+            color: var(--gold);
+            letter-spacing: 2px;
+        }
+
+        /* --- Navigation --- */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(249, 247, 242, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1.2rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .logo {
+            font-family: 'Cinzel', serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--emerald-dark);
+            text-decoration: none;
+        }
+
+        .logo span { color: var(--gold); }
+
+        .btn-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.6rem 1.5rem;
+            background: transparent;
+            color: var(--emerald-dark);
+            text-decoration: none;
+            font-family: 'Cinzel', serif;
+            font-weight: 600;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            border: 1px solid var(--emerald-dark);
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-back:hover {
+            background: var(--emerald-dark);
+            color: var(--gold);
+            border-color: var(--gold);
+        }
+
+        /* --- Header Section --- */
+        .chapter-header {
+            padding: 10rem 5% 4rem;
+            background: linear-gradient(135deg, var(--emerald-dark) 0%, var(--emerald) 100%);
+            color: var(--white);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .chapter-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d4af37' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .chapter-header h1 {
+            font-size: 3.5rem;
+            color: var(--gold-light);
+            margin-bottom: 1rem;
+            position: relative;
+        }
+
+        .chapter-header p {
+            font-size: 1.2rem;
+            font-weight: 300;
+            max-width: 700px;
+            margin: 0 auto;
+            opacity: 0.9;
+            position: relative;
+        }
+
+        /* --- Content Section --- */
+        .content-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 4rem 5%;
+        }
+
+        .topic-card {
+            background: var(--white);
+            border-radius: 8px;
+            padding: 2.5rem;
+            margin-bottom: 2.5rem;
+            box-shadow: var(--shadow-soft);
+            border-left: 4px solid var(--gold);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .topic-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-luxury);
+        }
+
+        .topic-number {
+            font-family: 'Cinzel', serif;
+            font-size: 0.9rem;
+            color: var(--gold);
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .topic-card h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: var(--emerald-dark);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .topic-card h2 i {
+            color: var(--gold);
+            font-size: 1.4rem;
+        }
+
+        .topic-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1rem;
+        }
+
+        .topic-list li {
+            position: relative;
+            padding-left: 1.8rem;
+            color: #444;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .topic-list li::before {
+            content: '\f00c';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            top: 4px;
+            color: var(--emerald);
+            font-size: 0.8rem;
+        }
+
+        .sub-topic {
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px dashed rgba(212, 175, 55, 0.4);
+        }
+
+        .sub-topic h3 {
+            font-size: 1.2rem;
+            color: var(--emerald);
+            margin-bottom: 1rem;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+        }
+
+        /* --- Tables --- */
+        .table-container {
+            overflow-x: auto;
+            margin: 2rem 0;
+            border-radius: 8px;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .luxury-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--white);
+            font-size: 0.95rem;
+        }
+
+        .luxury-table thead {
+            background: linear-gradient(135deg, var(--emerald-dark) 0%, var(--emerald) 100%);
+            color: var(--gold-light);
+        }
+
+        .luxury-table th {
+            padding: 1.2rem 1rem;
+            text-align: left;
+            font-family: 'Cinzel', serif;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .luxury-table td {
+            padding: 1rem;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+            color: #444;
+        }
+
+        .luxury-table tbody tr:hover {
+            background-color: var(--gold-light);
+            transition: background-color 0.3s ease;
+        }
+
+        .luxury-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .table-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: var(--emerald-dark);
+            margin: 2rem 0 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--gold);
+        }
+
+        /* --- Images --- */
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .image-card {
+            background: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+            transition: transform 0.3s ease;
+        }
+
+        .image-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .image-placeholder {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, var(--emerald) 0%, var(--emerald-dark) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold-light);
+            font-size: 3rem;
+        }
+
+        .image-caption {
+            padding: 1rem;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #666;
+            font-style: italic;
+        }
+
+        .featured-image {
+            width: 100%;
+            border-radius: 8px;
+            margin: 2rem 0;
+            box-shadow: var(--shadow-luxury);
+            overflow: hidden;
+        }
+
+        .featured-image-placeholder {
+            width: 100%;
+            height: 400px;
+            background: linear-gradient(135deg, var(--gold) 0%, var(--emerald) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 4rem;
+        }
+
+        /* --- References Section --- */
+        .references-section {
+            background: var(--white);
+            padding: 3rem;
+            border-radius: 8px;
+            margin-top: 3rem;
+            box-shadow: var(--shadow-soft);
+            border-top: 4px solid var(--gold);
+        }
+
+        .references-section h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            color: var(--emerald-dark);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .reference-list {
+            list-style: none;
+            counter-reset: ref-counter;
+        }
+
+        .reference-list li {
+            counter-increment: ref-counter;
+            padding-left: 2.5rem;
+            position: relative;
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #444;
+        }
+
+        .reference-list li::before {
+            content: "[" counter(ref-counter) "]";
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+            font-weight: 600;
+            font-family: 'Cinzel', serif;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background: var(--emerald-dark);
+            color: var(--cream);
+            text-align: center;
+            padding: 3rem 5%;
+            margin-top: 4rem;
+        }
+
+        footer .footer-logo {
+            font-family: 'Cinzel', serif;
+            font-size: 1.5rem;
+            color: var(--gold);
+            margin-bottom: 1rem;
+        }
+
+        footer p {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            margin-bottom: 0.5rem;
+        }
+
+        footer a {
+            color: var(--gold-light);
+            text-decoration: none;
+        }
+
+        /* --- Animation --- */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* --- Responsive --- */
+        @media (max-width: 768px) {
+            .chapter-header h1 { font-size: 2.5rem; }
+            .topic-card { padding: 1.5rem; }
+            .topic-list { grid-template-columns: 1fr; }
+            .luxury-table { font-size: 0.85rem; }
+            .luxury-table th, .luxury-table td { padding: 0.8rem 0.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html" class="logo">GURU <span>MADRASAH</span></a>
+        <a href="index.html" class="btn-back">
+            <i class="fas fa-arrow-left"></i> KEMBALI KE BERANDA
+        </a>
+    </nav>
+
+    <!-- Chapter Header -->
+    <header class="chapter-header">
+        <p class="luxury-text" style="color: var(--gold-light); opacity: 0.8;">BAB PERTAMA</p>
+        <h1>Guru Merdeka</h1>
+        <p>Menuju transformasi pendidikan yang bahagia, inovatif, kreatif, dan profesional demi mencetak generasi emas yang berakhlak mulia.</p>
+    </header>
+
+    <!-- Main Content -->
+    <main class="content-container">
+
+        <!-- Featured Image -->
+        <div class="featured-image fade-in">
+            <div class="featured-image-placeholder">
+                <i class="fas fa-chalkboard-teacher"></i>
+            </div>
+        </div>
+        <p style="text-align: center; font-style: italic; color: #666; margin-bottom: 2rem;">Gambar 1.1: Guru Merdeka sebagai agen perubahan dalam pendidikan modern</p>
+
+        <!-- Topik 1 dengan Tabel -->
+        <article class="topic-card fade-in">
+            <span class="topic-number">01</span>
+            <h2><i class="fas fa-chalkboard-teacher"></i> Guru Mengajar & Guru Bahagia</h2>
+            <p style="margin-bottom: 1.5rem; color: #666; font-style: italic;">Keterampilan Mengajar Yang Wajib Dimiliki Guru</p>
+            
+            <div class="table-container">
+                <table class="luxury-table">
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Keterampilan</th>
+                            <th>Deskripsi</th>
+                            <th>Indikator Keberhasilan</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Menimbulkan rasa keingintahuan</td>
+                            <td>Membangun curiosity siswa terhadap materi</td>
+                            <td>Siswa aktif bertanya dan mengeksplorasi</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Merangsang fungsi berpikir</td>
+                            <td>Mengaktifkan proses kognitif siswa</td>
+                            <td>Siswa mampu menganalisis dan mensintesis</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Mengembangkan keterampilan berpikir</td>
+                            <td>Melatih critical thinking dan problem solving</td>
+                            <td>Siswa dapat menyelesaikan masalah kompleks</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Memfokuskan perhatian siswa</td>
+                            <td>Menjaga konsentrasi dan engagement</td>
+                            <td>Perhatian siswa tetap pada materi pembelajaran</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Mendiagnosis kesulitan belajar</td>
+                            <td>Mengidentifikasi hambatan belajar</td>
+                            <td>Intervensi tepat untuk kesulitan belajar</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>Mengkomunikasikan harapan</td>
+                            <td>Menyampaikan ekspektasi dengan jelas</td>
+                            <td>Siswa memahami target pembelajaran</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </article>
+
+        <!-- Topik 2 dengan Gambar -->
+        <article class="topic-card fade-in">
+            <span class="topic-number">02</span>
+            <h2><i class="fas fa-smile-beam"></i> Guru Mendidik & Guru Menyenangkan</h2>
+            <p style="margin-bottom: 1.5rem; color: #666; font-style: italic;">Menciptakan atmosfer belajar yang positif dan membahagiakan</p>
+            
+            <div class="image-gallery">
+                <div class="image-card">
+                    <div class="image-placeholder">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <div class="image-caption">Gambar 1.2: Pembelajaran melalui permainan edukatif</div>
+                </div>
+                <div class="image-card">
+                    <div class="image-placeholder">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <div class="image-caption">Gambar 1.3: Bercerita dan mendongeng sebagai metode pembelajaran</div>
+                </div>
+                <div class="image-card">
+                    <div class="image-placeholder">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <div class="image-caption">Gambar 1.4: Aktivitas fisik dalam pembelajaran</div>
+                </div>
+            </div>
+
+            <ul class="topic-list">
+                <li>Gunakan permainan edukatif untuk mencairkan suasana</li>
+                <li>Bercerita dan mendongeng untuk menyampaikan nilai moral</li>
+                <li>Libatkan aktivitas fisik untuk menjaga energi dan fokus siswa</li>
+                <li>Manfaatkan media visual yang menarik dan relevan</li>
+                <li>Berikan apresiasi tulus atas setiap usaha dan pencapaian siswa</li>
+                <li>Bebaskan anak bereksplorasi dalam batas-batas yang mendidik</li>
+            </ul>
+        </article>
+
+        <!-- Topik 3 dengan Tabel -->
+        <article class="topic-card fade-in">
+            <span class="topic-number">03</span>
+            <h2><i class="fas fa-lightbulb"></i> Guru Hebat & Guru Inovatif</h2>
+            
+            <h3 class="table-title">Karakteristik Guru Inovatif</h3>
+            <div class="table-container">
+                <table class="luxury-table">
+                    <thead>
+                        <tr>
+                            <th>Karakteristik</th>
+                            <th>Implementasi dalam Pembelajaran</th>
+                            <th>Dampak bagi Siswa</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Inspiratif & Adaptif</strong></td>
+                            <td>Memberi semangat dan menyesuaikan dengan perubahan</td>
+                            <td>Siswa termotivasi dan mudah beradaptasi</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Berpusat pada Siswa</strong></td>
+                            <td>Menjadikan kebutuhan siswa sebagai prioritas</td>
+                            <td>Pembelajaran lebih relevan dan bermakna</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Fasilitator</strong></td>
+                            <td>Membimbing proses belajar, bukan menggurui</td>
+                            <td>Siswa lebih mandiri dan kreatif</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </article>
+
+        <!-- Topik 4 -->
+        <article class="topic-card fade-in">
+            <span class="topic-number">04</span>
+            <h2><i class="fas fa-rocket"></i> Guru Terdepan & Guru Kreatif</h2>
+            <ul class="topic-list">
+                <li>Penguasaan Teknologi Modern dalam pembelajaran</li>
+                <li>Menjadi Agen Perubahan (Trendsetter) di lingkungan pendidikan</li>
+                <li>Pembelajar Sepanjang Hayat (Long-life Learner)</li>
+                <li>Berorientasi pada Masa Depan peserta didik</li>
+                <li>Keluwesan Berpikir (Flexibility) dalam menghadapi tantangan</li>
+                <li>Variasi Desain Pembelajaran yang tidak monoton</li>
+                <li>Orisinalitas Ide (Originality) dalam menyusun materi</li>
+                <li>Kemampuan Memecahkan Masalah (Problem Solving) di kelas</li>
+                <li>Membangun Kelas Menyenangkan yang dinamis</li>
+            </ul>
+        </article>
+
+        <!-- Topik 5 dengan Tabel -->
+        <article class="topic-card fade-in">
+            <span class="topic-number">05</span>
+            <h2><i class="fas fa-heart"></i> Guru Tauladan & Guru Idola</h2>
+            
+            <h3 class="table-title">Fondasi Guru Teladan dan Guru Idola</h3>
+            <div class="table-container">
+                <table class="luxury-table">
+                    <thead>
+                        <tr>
+                            <th>Kategori</th>
+                            <th>Fondasi</th>
+                            <th>Implementasi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="4"><strong>Guru Teladan</strong><br><em>(Menjadi Panutan)</em></td>
+                            <td>Konsisten dalam Tindakan</td>
+                            <td>Perkataan dan perbuatan selaras</td>
+                        </tr>
+                        <tr>
+                            <td>Penguasaan Materi yang Matang</td>
+                            <td>Kompetensi keilmuan yang mendalam</td>
+                        </tr>
+                        <tr>
+                            <td>Adil Tanpa Pilih Kasih</td>
+                            <td>Perlakuan sama kepada semua siswa</td>
+                        </tr>
+                        <tr>
+                            <td>Menjaga Lisan dan Sikap</td>
+                            <td>Berbicara dan bersikap santun</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="4"><strong>Guru Idola</strong><br><em>(Memikat Hati Siswa)</em></td>
+                            <td>Hafal Nama dan Karakter Anak</td>
+                            <td>Mengenali setiap siswa secara personal</td>
+                        </tr>
+                        <tr>
+                            <td>Pendengar yang Empatis</td>
+                            <td>Mendengarkan dengan penuh perhatian</td>
+                        </tr>
+                        <tr>
+                            <td>Gunakan Humor yang Sehat</td>
+                            <td>Mencairkan suasana dengan candaan positif</td>
+                        </tr>
+                        <tr>
+                            <td>Murah Senyum dan Energetik</td>
+                            <td>Menunjukkan antusiasme dalam mengajar</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </article>
+
+        <!-- Topik 6 -->
+        <article class="topic-card fade-in">
+            <span class="topic-number">06</span>
+            <h2><i class="fas fa-briefcase"></i> Guru Bertanggung Jawab & Guru Profesional</h2>
+            
+            <div class="sub-topic">
+                <h3><i class="fas fa-shield-alt" style="color: var(--gold); margin-right: 8px;"></i> Indikator "Guru Bertanggung Jawab"</h3>
+                <ul class="topic-list">
+                    <li>Tanggung Jawab Akademik: Mencerdaskan kehidupan bangsa</li>
+                    <li>Tanggung Jawab Moral & Karakter: Membentuk akhlak mulia</li>
+                    <li>Tanggung Jawab Keamanan Siswa: Menjaga keselamatan fisik dan psikis</li>
+                    <li>Tanggung Jawab Profesi: Menjunjung tinggi kode etik guru</li>
+                </ul>
+            </div>
+
+            <div class="sub-topic">
+                <h3><i class="fas fa-certificate" style="color: var(--gold); margin-right: 8px;"></i> Indikator "Guru Profesional"</h3>
+                <ul class="topic-list">
+                    <li>Memiliki Kualifikasi Resmi dan tersertifikasi</li>
+                    <li>Adaptif Terhadap Zaman dan perkembangan teknologi</li>
+                    <li>Pembelajar Mandiri yang terus mengasah kompetensi</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- References Section -->
+        <section class="references-section fade-in">
+            <h2><i class="fas fa-book"></i> Daftar Referensi</h2>
+            <ol class="reference-list">
+                <li>Undang-Undang Nomor 14 Tahun 2005 tentang Guru dan Dosen. Jakarta: Sekretariat Negara.</li>
+                <li>Peraturan Pemerintah Nomor 74 Tahun 2008 tentang Guru. Jakarta: Sekretariat Negara.</li>
+                <li>Permendiknas Nomor 16 Tahun 2007 tentang Standar Kualifikasi Akademik dan Kompetensi Guru. Jakarta: Departemen Pendidikan Nasional.</li>
+                <li>Mulyasa, E. (2013). <em>Standar Kompetensi dan Sertifikasi Guru</em>. Bandung: Remaja Rosdakarya.</li>
+                <li>Uno, Hamzah B. (2010). <em>Profesi Keguruan</em>. Jakarta: Rineka Cipta.</li>
+                <li>Majid, Abdul. (2014). <em>Pembelajaran Tematik Terpadu: Teori, Praktik, dan Penilaian</em>. Jakarta: Rajawali Pers.</li>
+                <li>Sardiman, A.M. (2014). <em>Interaksi dan Motivasi Belajar Mengajar</em>. Jakarta: Rajawali Pers.</li>
+                <li>Slameto. (2010). <em>Belajar dan Faktor-Faktor yang Mempengaruhinya</em>. Jakarta: Rineka Cipta.</li>
+                <li>Trianto. (2010). <em>Mendesain Model Pembelajaran Inovatif-Progresif</em>. Jakarta: Kencana Prenada Media Group.</li>
+                <li>Sanjaya, Wina. (2011). <em>Strategi Pembelajaran Berorientasi Standar Proses Pendidikan</em>. Jakarta: Kencana Prenada Media Group.</li>
+                <li>Kunandar. (2013). <em>Guru Profesional: Implementasi Kurikulum Tingkat Satuan Pendidikan (KTSP) dan Sukses dalam Sertifikasi Guru</em>. Jakarta: Rajawali Pers.</li>
+                <li>Majelis Guru Madrasah Indonesia. (2020). <em>Panduan Guru Madrasah Profesional</em>. Jakarta: MGMI.</li>
+                <li>Kementerian Agama RI. (2019). <em>Pedoman Pembelajaran di Madrasah</em>. Jakarta: Direktorat Jenderal Pendidikan Islam.</li>
+                <li>Shaleh, Abdul Rahman. (2018). <em>Pendidikan Karakter di Madrasah</em>. Yogyakarta: Pustaka Pelajar.</li>
+                <li>Fatimah, Siti. (2021). <em>Guru Inovatif di Era Digital</em>. Surabaya: Pena Salsabila.</li>
+            </ol>
+        </section>
+
+        <!-- Navigation to Next Chapter -->
+        <div style="text-align: center; margin-top: 4rem; padding: 2rem; background: var(--white); border-radius: 8px; box-shadow: var(--shadow-soft);">
+            <p class="luxury-text" style="margin-bottom: 1rem;">LANJUTKAN PERJALANAN</p>
+            <a href="2.html" target="_blank" class="btn-back" style="background: var(--emerald-dark); color: var(--gold-light); border: none; padding: 1rem 2.5rem; font-size: 1rem;">
+                BACA BAB II: KOMPETENSI GURU MADRASAH <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+            </a>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-logo">GURU MADRASAH</div>
+        <p>Ditulis oleh <strong>Indra Jaya</strong></p>
+        <p>Hubungi Penulis: <a href="mailto:indra75jaya@gmail.com">indra75jaya@gmail.com</a></p>
+        <br>
+        <p style="font-size: 0.8rem; opacity: 0.6;">&copy; 2026 Indra Jaya. Hak Cipta Dilindungi Undang-Undang.</p>
+    </footer>
+
+    <!-- Script untuk Animasi Scroll -->
+    <script>
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

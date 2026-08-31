@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guru Madrasah | Indra Jaya</title>
+    
+    <!-- Google Fonts untuk kesan Luxury & Modern -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --gold-light: #F4E8C1;
+            --emerald: #064E3B;
+            --emerald-dark: #022C22;
+            --charcoal: #1A1A1A;
+            --cream: #F9F7F2;
+            --white: #FFFFFF;
+            --shadow-soft: 0 10px 40px rgba(0, 0, 0, 0.08);
+            --shadow-luxury: 0 20px 60px rgba(6, 78, 59, 0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--cream);
+            color: var(--charcoal);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            color: var(--emerald-dark);
+        }
+
+        .luxury-text {
+            font-family: 'Cinzel', serif;
+            color: var(--gold);
+            letter-spacing: 2px;
+        }
+
+        /* --- Navigation --- */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(249, 247, 242, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1.2rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .logo {
+            font-family: 'Cinzel', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--emerald-dark);
+            text-decoration: none;
+        }
+
+        .logo span { color: var(--gold); }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--charcoal);
+            margin-left: 2rem;
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: color 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .nav-links a:hover { color: var(--gold); }
+
+        /* --- Hero Section --- */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 8rem 5% 4rem;
+            background: linear-gradient(135deg, var(--cream) 0%, #E8E4D9 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            max-width: 1200px;
+            width: 100%;
+            align-items: center;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+            color: var(--emerald-dark);
+        }
+
+        .hero-content .subtitle {
+            font-size: 1.2rem;
+            color: var(--gold);
+            font-family: 'Cinzel', serif;
+            margin-bottom: 1.5rem;
+            letter-spacing: 3px;
+        }
+
+        .hero-content p {
+            font-size: 1.05rem;
+            color: #555;
+            margin-bottom: 2rem;
+            max-width: 500px;
+        }
+
+        .author-info {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            padding: 1rem;
+            background: rgba(255, 255, 255, 0.6);
+            border-left: 3px solid var(--gold);
+            border-radius: 0 8px 8px 0;
+        }
+
+        /* GANTI GAMBAR DI SINI: photo-penulis.png */
+        .author-photo {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--gold);
+        }
+
+        .author-details h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.2rem;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+        }
+
+        .author-details a {
+            color: var(--emerald);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        .author-details a:hover { color: var(--gold); }
+
+        .btn-luxury {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            background: var(--emerald-dark);
+            color: var(--gold-light);
+            text-decoration: none;
+            font-family: 'Cinzel', serif;
+            font-weight: 600;
+            letter-spacing: 2px;
+            border: 1px solid var(--gold);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-luxury:hover {
+            background: var(--gold);
+            color: var(--emerald-dark);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-luxury);
+        }
+
+        .hero-image {
+            position: relative;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* GANTI GAMBAR DI SINI: cover-buku.png */
+        .book-cover {
+            width: 350px;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: var(--shadow-luxury);
+            transform: perspective(1000px) rotateY(-10deg);
+            transition: transform 0.5s ease;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .book-cover:hover {
+            transform: perspective(1000px) rotateY(0deg) scale(1.02);
+        }
+
+        /* --- Lembaran Awal Section --- */
+        .section {
+            padding: 6rem 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .section-title .divider {
+            width: 80px;
+            height: 3px;
+            background: var(--gold);
+            margin: 0 auto;
+        }
+
+        .intro-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .intro-card {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 4px;
+            box-shadow: var(--shadow-soft);
+            border-top: 3px solid var(--gold);
+            transition: transform 0.3s ease;
+        }
+
+        .intro-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .intro-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            color: var(--emerald);
+        }
+
+        .intro-card p {
+            font-size: 0.95rem;
+            color: #666;
+            text-align: justify;
+        }
+
+        /* --- Bab Sections --- */
+        .bab-section {
+            background: var(--white);
+            margin: 2rem 0;
+            padding: 4rem 5%;
+            border-radius: 8px;
+            box-shadow: var(--shadow-soft);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bab-section::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 5px;
+            background: linear-gradient(to bottom, var(--gold), var(--emerald));
+        }
+
+        .bab-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .bab-number {
+            font-family: 'Cinzel', serif;
+            font-size: 4rem;
+            color: rgba(212, 175, 55, 0.2);
+            font-weight: 700;
+            line-height: 1;
+        }
+
+        .bab-title h3 {
+            font-size: 2rem;
+            color: var(--emerald-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .bab-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .bab-list {
+            list-style: none;
+        }
+
+        .bab-list li {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .bab-list li i {
+            color: var(--gold);
+        }
+
+        .bab-action {
+            text-align: center;
+            padding: 2rem;
+            background: var(--cream);
+            border-radius: 8px;
+            border: 1px dashed var(--gold);
+        }
+
+        .bab-action p {
+            margin-bottom: 1.5rem;
+            font-style: italic;
+            color: #666;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background: var(--emerald-dark);
+            color: var(--cream);
+            text-align: center;
+            padding: 3rem 5%;
+            margin-top: 4rem;
+        }
+
+        footer .footer-logo {
+            font-family: 'Cinzel', serif;
+            font-size: 1.8rem;
+            color: var(--gold);
+            margin-bottom: 1rem;
+        }
+
+        footer p {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            margin-bottom: 0.5rem;
+        }
+
+        footer a {
+            color: var(--gold-light);
+            text-decoration: none;
+        }
+
+        /* --- Responsive --- */
+        @media (max-width: 968px) {
+            .hero-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .hero-content p, .author-info {
+                margin-left: auto;
+                margin-right: auto;
+            }
+            .author-info { justify-content: center; }
+            .book-cover {
+                width: 280px;
+                transform: none;
+            }
+            .book-cover:hover { transform: scale(1.02); }
+            .bab-content {
+                grid-template-columns: 1fr;
+            }
+            .bab-header {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .hero-content h1 { font-size: 2.5rem; }
+            .nav-links { display: none; } /* Sederhana untuk mobile */
+        }
+
+        /* Animation */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#" class="logo">GURU <span>MADRASAH</span></a>
+        <div class="nav-links">
+            <a href="#lembaran-awal">Pratinjau</a>
+            <a href="#bab1">Bab I</a>
+            <a href="#bab2">Bab II</a>
+            <a href="#bab3">Bab III</a>
+            <a href="#kontak">Kontak</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content fade-in">
+                <p class="subtitle">KARYA TERBARU</p>
+                <h1>Guru Madrasah</h1>
+                <p>Sebuah panduan komprehensif tentang transformasi pendidikan, kompetensi abad 21, dan penguasaan media pembelajaran untuk menciptakan generasi emas yang berakhlak mulia dan cerdas.</p>
+                
+                <div class="author-info">
+                    <!-- GANTI GAMBAR DI SINI: Pastikan file 'photo-penulis.png' berada di folder yang sama -->
+                    <img src="photo-penulis.png" alt="Foto Penulis Indra Jaya" class="author-photo" onerror="this.src='https://via.placeholder.com/60x60/064E3B/D4AF37?text=IJ'">
+                    <div class="author-details">
+                        <h4>Indra Jaya</h4>
+                        <a href="mailto:indra75jaya@gmail.com"><i class="fas fa-envelope"></i> indra75jaya@gmail.com</a>
+                    </div>
+                </div>
+
+                <a href="#lembaran-awal" class="btn-luxury">JELAJAHI BUKU</a>
+            </div>
+            
+            <div class="hero-image fade-in">
+                <!-- GANTI GAMBAR DI SINI: Pastikan file 'cover-buku.png' berada di folder yang sama -->
+                <img src="cover-buku.png" alt="Cover Buku Guru Madrasah" class="book-cover" onerror="this.src='https://via.placeholder.com/350x500/064E3B/D4AF37?text=COVER+BUKU\nGuru+Madrasah'">
+            </div>
+        </div>
+    </section>
+
+    <!-- Lembaran Awal Section -->
+    <section id="lembaran-awal" class="section">
+        <div class="section-title fade-in">
+            <p class="luxury-text">PRATINJAU EKSKLUSIF</p>
+            <h2>Lembaran Awal</h2>
+            <div class="divider"></div>
+        </div>
+
+        <div class="intro-grid">
+            <div class="intro-card fade-in">
+                <h3><i class="fas fa-feather-alt" style="color: var(--gold); margin-right: 10px;"></i> Abstrak</h3>
+                <p>Buku ini menguraikan paradigma baru guru madrasah yang tidak hanya sebagai pengajar, tetapi juga pendidik, inovator, dan teladan. Dibahas tuntas mengenai kompetensi pedagogis, kepribadian, sosial, dan profesional, serta strategi penguasaan media pembelajaran di era digital.</p>
+            </div>
+            
+            <div class="intro-card fade-in">
+                <h3><i class="fas fa-pen-fancy" style="color: var(--gold); margin-right: 10px;"></i> Prakata Penulis</h3>
+                <p>"Guru adalah cahaya di tengah kegelapan ketidaktahuan." Buku ini lahir dari dedikasi dan pengalaman nyata di lapangan, dipersembahkan untuk seluruh pendidik yang ingin bertransformasi menjadi agen perubahan yang bahagia, kreatif, dan profesional dalam mendampingi peserta didik.</p>
+            </div>
+            
+            <div class="intro-card fade-in">
+                <h3><i class="fas fa-award" style="color: var(--gold); margin-right: 10px;"></i> Sepata Kata dari Ahli</h3>
+                <p>"Karya Indra Jaya ini adalah kompas yang sangat dibutuhkan oleh guru madrasah modern. Pendekatannya yang humanis, adaptif terhadap teknologi, dan berakar pada nilai-nilai keislaman menjadikannya bacaan wajib bagi setiap praktisi pendidikan."</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- BAB I Section -->
+    <section id="bab1" class="section">
+        <div class="bab-section fade-in">
+            <div class="bab-header">
+                <div class="bab-number">01</div>
+                <div class="bab-title">
+                    <p class="luxury-text">BAB PERTAMA</p>
+                    <h3>Guru Merdeka</h3>
+                    <p style="color: #666; margin-top: 0.5rem;">Mengajar dengan Bahagia, Mendidik dengan Menyenangkan, dan Menjadi Pribadi yang Inovatif serta Kreatif.</p>
+                </div>
+            </div>
+            <div class="bab-content">
+                <ul class="bab-list">
+                    <li><i class="fas fa-check-circle"></i> <strong>Guru Mengajar & Bahagia:</strong> Menimbulkan rasa keingintahuan, merangsang fungsi berpikir, dan mendiagnosis kesulitan belajar.</li>
+                    <li><i class="fas fa-check-circle"></i> <strong>Guru Mendidik & Menyenangkan:</strong> Menggunakan permainan, bercerita, aktivitas fisik, dan apresiasi tulus.</li>
+                    <li><i class="fas fa-check-circle"></i> <strong>Guru Hebat & Inovatif:</strong> Inspiratif, adaptif, berpusat pada siswa, dan berperan sebagai fasilitator.</li>
+                    <li><i class="fas fa-check-circle"></i> <strong>Guru Terdepan & Kreatif:</strong> Penguasaan teknologi, agen perubahan, dan orisinalitas ide.</li>
+                    <li><i class="fas fa-check-circle"></i> <strong>Guru Tauladan & Idola:</strong> Konsisten, adil, empatik, dan memikat hati siswa dengan humor sehat.</li>
+                    <li><i class="fas fa-check-circle"></i> <strong>Guru Bertanggung Jawab & Profesional:</strong> Tanggung jawab akademik, moral, keamanan, dan komitmen mutu.</li>
+                </ul>
+                <div class="bab-action">
+                    <p>Mendalami filosofi Guru Merdeka dan transformasi kelas yang menyenangkan.</p>
+                    <!-- Tautan ke 1.html dengan target blank -->
+                    <a href="1.html" target="_blank" class="btn-luxury">BACA BAB I <i class="fas fa-arrow-right" style="margin-left: 8px;"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BAB II Section -->
+    <section id="bab2" class="section">
+        <div class="bab-section fade-in">
+            <div class="bab-header">
+                <div class="bab-number">02</div>
+                <div class="bab-title">
+                    <p class="luxury-text">BAB KEDUA</p>
+                    <h3>Kompetensi Guru Madrasah</h3>
+                    <p style="color: #666; margin-top: 0.5rem;">Empat pilar utama kompetensi yang wajib dikuasai oleh setiap pendidik profesional.</p>
+                </div>
+            </div>
+            <div class="bab-content">
+                <ul class="bab-list">
+                    <li><i class="fas fa-star"></i> <strong>Kompetensi Pedagogis:</strong> Memahami karakteristik peserta didik, teori belajar, pengembangan kurikulum, dan penilaian evaluasi.</li>
+                    <li><i class="fas fa-star"></i> <strong>Kompetensi Kepribadian:</strong> Bertindak sesuai norma agama & hukum, jujur, berakhlak mulia, mantap, stabil, dan dewasa.</li>
+                    <li><i class="fas fa-star"></i> <strong>Kompetensi Sosial:</strong> Bersikap inklusif, objektif, berkomunikasi secara efektif dan empatis, serta membangun kolaborasi.</li>
+                    <li><i class="fas fa-star"></i> <strong>Kompetensi Profesional:</strong> Menguasai substansi keilmuan, mengorganisasikan konten, dan melakukan refleksi berkelanjutan.</li>
+                </ul>
+                <div class="bab-action">
+                    <p>Menyusun fondasi profesionalisme guru berdasarkan standar kompetensi nasional.</p>
+                    <!-- Tautan ke 2.html dengan target blank -->
+                    <a href="2.html" target="_blank" class="btn-luxury">BACA BAB II <i class="fas fa-arrow-right" style="margin-left: 8px;"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BAB III Section -->
+    <section id="bab3" class="section">
+        <div class="bab-section fade-in">
+            <div class="bab-header">
+                <div class="bab-number">03</div>
+                <div class="bab-title">
+                    <p class="luxury-text">BAB KETIGA</p>
+                    <h3>Guru Menguasai Media Pembelajaran</h3>
+                    <p style="color: #666; margin-top: 0.5rem;">Integrasi teknologi dan kreativitas dalam menciptakan pengalaman belajar yang solutif.</p>
+                </div>
+            </div>
+            <div class="bab-content">
+                <ul class="bab-list">
+                    <li><i class="fas fa-laptop-code"></i> <strong>Sosok Nyata:</strong> Inspirasi dari guru inovatif penerima penghargaan (Nurul Afifah, Eka Widyastuti, Lili Gusni).</li>
+                    <li><i class="fas fa-laptop-code"></i> <strong>Paham Jenis Media:</strong> Penguasaan multimedia dan variasi alat peraga modern.</li>
+                    <li><i class="fas fa-laptop-code"></i> <strong>Prinsip TPACK:</strong> Integrasi Technology, Pedagogy, and Content Knowledge yang tepat guna.</li>
+                    <li><i class="fas fa-laptop-code"></i> <strong>Kreatif & Solutif:</strong> Ketepatan memilih media dan kemampuan memecahkan masalah pembelajaran.</li>
+                </ul>
+                <div class="bab-action">
+                    <p>Strategi praktis mengadopsi teknologi tanpa kehilangan esensi pendidikan.</p>
+                    <!-- Tautan ke 3.html dengan target blank -->
+                    <a href="3.html" target="_blank" class="btn-luxury">BACA BAB III <i class="fas fa-arrow-right" style="margin-left: 8px;"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Penutup / Footer -->
+    <footer id="kontak">
+        <div class="footer-logo">GURU MADRASAH</div>
+        <p>Ditulis oleh <strong>Indra Jaya</strong></p>
+        <p>Hubungi Penulis: <a href="mailto:indra75jaya@gmail.com">indra75jaya@gmail.com</a></p>
+        <br>
+        <p style="font-size: 0.8rem; opacity: 0.6;">&copy; 2026 Indra Jaya. Hak Cipta Dilindungi Undang-Undang.</p>
+    </footer>
+
+    <!-- Script untuk Animasi Scroll -->
+    <script>
+        // Smooth scroll untuk link navigasi
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Intersection Observer untuk animasi fade-in saat scroll
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target); // Hanya animasi sekali
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

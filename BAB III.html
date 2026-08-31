@@ -1,0 +1,1509 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bab III: Guru Menguasai Media Pembelajaran | Guru Madrasah</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --gold-light: #F4E8C1;
+            --emerald: #064E3B;
+            --emerald-dark: #022C22;
+            --charcoal: #1A1A1A;
+            --cream: #F9F7F2;
+            --white: #FFFFFF;
+            --shadow-soft: 0 10px 40px rgba(0, 0, 0, 0.08);
+            --shadow-luxury: 0 20px 60px rgba(6, 78, 59, 0.15);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--cream);
+            color: var(--charcoal);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            color: var(--emerald-dark);
+        }
+
+        .luxury-text {
+            font-family: 'Cinzel', serif;
+            color: var(--gold);
+            letter-spacing: 2px;
+        }
+
+        /* --- Navigation --- */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(249, 247, 242, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1.2rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .logo {
+            font-family: 'Cinzel', serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--emerald-dark);
+            text-decoration: none;
+        }
+
+        .logo span { color: var(--gold); }
+
+        .btn-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.6rem 1.5rem;
+            background: transparent;
+            color: var(--emerald-dark);
+            text-decoration: none;
+            font-family: 'Cinzel', serif;
+            font-weight: 600;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            border: 1px solid var(--emerald-dark);
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-back:hover {
+            background: var(--emerald-dark);
+            color: var(--gold);
+            border-color: var(--gold);
+        }
+
+        /* --- Header Section --- */
+        .chapter-header {
+            padding: 10rem 5% 4rem;
+            background: linear-gradient(135deg, var(--emerald-dark) 0%, var(--emerald) 100%);
+            color: var(--white);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .chapter-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d4af37' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .chapter-header h1 {
+            font-size: 3.5rem;
+            color: var(--gold-light);
+            margin-bottom: 1rem;
+            position: relative;
+        }
+
+        .chapter-header p {
+            font-size: 1.2rem;
+            font-weight: 300;
+            max-width: 700px;
+            margin: 0 auto;
+            opacity: 0.9;
+            position: relative;
+        }
+
+        /* --- Content Section --- */
+        .content-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 4rem 5%;
+        }
+
+        .topic-section {
+            background: var(--white);
+            border-radius: 8px;
+            padding: 3rem;
+            margin-bottom: 3rem;
+            box-shadow: var(--shadow-soft);
+            border-left: 4px solid var(--gold);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .topic-section:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-luxury);
+        }
+
+        .topic-number {
+            font-family: 'Cinzel', serif;
+            font-size: 1rem;
+            color: var(--gold);
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .topic-section h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: var(--emerald-dark);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .topic-section h2 i {
+            color: var(--gold);
+            font-size: 1.6rem;
+        }
+
+        .topic-section p {
+            color: #555;
+            margin-bottom: 1.5rem;
+            text-align: justify;
+        }
+
+        /* --- Quote Box --- */
+        .quote-box {
+            background: linear-gradient(135deg, var(--cream) 0%, var(--gold-light) 100%);
+            padding: 2rem;
+            border-radius: 8px;
+            border-left: 5px solid var(--gold);
+            margin: 2rem 0;
+            position: relative;
+            font-style: italic;
+        }
+
+        .quote-box::before {
+            content: '\201C';
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            color: var(--gold);
+            position: absolute;
+            top: -10px;
+            left: 20px;
+            opacity: 0.5;
+        }
+
+        .quote-box p {
+            font-size: 1.1rem;
+            color: var(--emerald-dark);
+            padding-left: 2rem;
+            margin: 0;
+        }
+
+        .quote-box .quote-author {
+            display: block;
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            color: var(--gold);
+            font-style: normal;
+            font-weight: 600;
+            text-align: right;
+        }
+
+        /* --- Callout Box --- */
+        .callout-box {
+            background: var(--cream);
+            padding: 1.5rem 2rem;
+            border-radius: 8px;
+            border: 2px dashed var(--gold);
+            margin: 2rem 0;
+        }
+
+        .callout-box h4 {
+            color: var(--emerald);
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .callout-box h4 i {
+            color: var(--gold);
+        }
+
+        .callout-box ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .callout-box ul li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: #555;
+        }
+
+        .callout-box ul li::before {
+            content: '\f00c';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+            font-size: 0.8rem;
+        }
+
+        /* --- Stat Box --- */
+        .stat-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, var(--emerald-dark) 0%, var(--emerald) 100%);
+            color: var(--white);
+            padding: 2rem 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: var(--shadow-soft);
+            transition: transform 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .stat-number {
+            font-family: 'Cinzel', serif;
+            font-size: 2.5rem;
+            color: var(--gold);
+            font-weight: 700;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        /* --- Profile Cards (Guru Inovatif) --- */
+        .profile-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .profile-card {
+            background: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .profile-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-luxury);
+        }
+
+        .profile-header {
+            background: linear-gradient(135deg, var(--emerald) 0%, var(--emerald-dark) 100%);
+            padding: 2rem;
+            text-align: center;
+            color: var(--white);
+            position: relative;
+        }
+
+        .profile-avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: var(--gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-size: 2.5rem;
+            color: var(--emerald-dark);
+            border: 4px solid var(--gold-light);
+        }
+
+        .profile-header h3 {
+            color: var(--gold-light);
+            font-size: 1.4rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .profile-header p {
+            color: var(--gold);
+            font-size: 0.9rem;
+            font-style: italic;
+            margin: 0;
+        }
+
+        .profile-body {
+            padding: 2rem;
+        }
+
+        .profile-body h4 {
+            color: var(--emerald);
+            font-size: 1rem;
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .profile-body h4 i {
+            color: var(--gold);
+        }
+
+        .profile-body p {
+            font-size: 0.95rem;
+            color: #555;
+            margin-bottom: 1rem;
+            text-align: justify;
+        }
+
+        .profile-achievement {
+            background: var(--gold-light);
+            padding: 1rem;
+            border-radius: 6px;
+            border-left: 3px solid var(--gold);
+            margin-top: 1rem;
+        }
+
+        .profile-achievement strong {
+            color: var(--emerald-dark);
+            display: block;
+            margin-bottom: 0.3rem;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* --- TPACK Framework --- */
+        .tpack-framework {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 3rem 0;
+            position: relative;
+        }
+
+        .tpack-circle {
+            position: relative;
+            width: 400px;
+            height: 400px;
+        }
+
+        .tpack-item {
+            position: absolute;
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+            font-weight: 600;
+            box-shadow: var(--shadow-luxury);
+            transition: transform 0.3s ease;
+        }
+
+        .tpack-item:hover {
+            transform: scale(1.1);
+            z-index: 10;
+        }
+
+        .tpack-item i {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .tpack-t {
+            background: linear-gradient(135deg, #D4AF37 0%, #B8941F 100%);
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .tpack-p {
+            background: linear-gradient(135deg, #064E3B 0%, #022C22 100%);
+            bottom: 20px;
+            left: 20px;
+        }
+
+        .tpack-c {
+            background: linear-gradient(135deg, #064E3B 0%, #022C22 100%);
+            bottom: 20px;
+            right: 20px;
+        }
+
+        .tpack-center {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--gold) 0%, var(--emerald-dark) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-weight: 700;
+            font-family: 'Cinzel', serif;
+            font-size: 1.5rem;
+            box-shadow: 0 0 30px rgba(212, 175, 55, 0.5);
+            text-align: center;
+        }
+
+        /* --- Tables --- */
+        .table-container {
+            overflow-x: auto;
+            margin: 2rem 0;
+            border-radius: 8px;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .luxury-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--white);
+            font-size: 0.95rem;
+        }
+
+        .luxury-table thead {
+            background: linear-gradient(135deg, var(--emerald-dark) 0%, var(--emerald) 100%);
+            color: var(--gold-light);
+        }
+
+        .luxury-table th {
+            padding: 1.2rem 1rem;
+            text-align: left;
+            font-family: 'Cinzel', serif;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .luxury-table td {
+            padding: 1rem;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+            color: #444;
+            vertical-align: top;
+        }
+
+        .luxury-table tbody tr:hover {
+            background-color: var(--gold-light);
+            transition: background-color 0.3s ease;
+        }
+
+        .luxury-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .table-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: var(--emerald-dark);
+            margin: 2rem 0 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--gold);
+        }
+
+        /* --- Images --- */
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .image-card {
+            background: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+            transition: transform 0.3s ease;
+        }
+
+        .image-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .image-placeholder {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, var(--emerald) 0%, var(--emerald-dark) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold-light);
+            font-size: 3rem;
+        }
+
+        .image-caption {
+            padding: 1rem;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #666;
+            font-style: italic;
+        }
+
+        .featured-image {
+            width: 100%;
+            border-radius: 8px;
+            margin: 2rem 0;
+            box-shadow: var(--shadow-luxury);
+            overflow: hidden;
+        }
+
+        .featured-image-placeholder {
+            width: 100%;
+            height: 400px;
+            background: linear-gradient(135deg, var(--gold) 0%, var(--emerald) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 4rem;
+        }
+
+        /* --- References Section --- */
+        .references-section {
+            background: var(--white);
+            padding: 3rem;
+            border-radius: 8px;
+            margin-top: 3rem;
+            box-shadow: var(--shadow-soft);
+            border-top: 4px solid var(--gold);
+        }
+
+        .references-section h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            color: var(--emerald-dark);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .reference-list {
+            list-style: none;
+            counter-reset: ref-counter;
+        }
+
+        .reference-list li {
+            counter-increment: ref-counter;
+            padding-left: 2.5rem;
+            position: relative;
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #444;
+        }
+
+        .reference-list li::before {
+            content: "[" counter(ref-counter) "]";
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+            font-weight: 600;
+            font-family: 'Cinzel', serif;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background: var(--emerald-dark);
+            color: var(--cream);
+            text-align: center;
+            padding: 3rem 5%;
+            margin-top: 4rem;
+        }
+
+        footer .footer-logo {
+            font-family: 'Cinzel', serif;
+            font-size: 1.5rem;
+            color: var(--gold);
+            margin-bottom: 1rem;
+        }
+
+        footer p {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            margin-bottom: 0.5rem;
+        }
+
+        footer a {
+            color: var(--gold-light);
+            text-decoration: none;
+        }
+
+        /* --- Animation --- */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* --- Responsive --- */
+        @media (max-width: 768px) {
+            .chapter-header h1 { font-size: 2.5rem; }
+            .topic-section { padding: 1.5rem; }
+            .tpack-circle {
+                width: 300px;
+                height: 300px;
+            }
+            .tpack-item {
+                width: 100px;
+                height: 100px;
+                font-size: 0.8rem;
+            }
+            .tpack-item i { font-size: 1.5rem; }
+            .tpack-center {
+                width: 90px;
+                height: 90px;
+                font-size: 1.2rem;
+            }
+            .luxury-table { font-size: 0.85rem; }
+            .luxury-table th, .luxury-table td { padding: 0.8rem 0.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html" class="logo">GURU <span>MADRASAH</span></a>
+        <a href="index.html" class="btn-back">
+            <i class="fas fa-arrow-left"></i> KEMBALI KE BERANDA
+        </a>
+    </nav>
+
+    <!-- Chapter Header -->
+    <header class="chapter-header">
+        <p class="luxury-text" style="color: var(--gold-light); opacity: 0.8;">BAB KETIGA</p>
+        <h1>Guru Menguasai Media Pembelajaran</h1>
+        <p>Integrasi teknologi dan kreativitas dalam menciptakan pengalaman belajar yang solutif, bermakna, dan transformatif di era digital.</p>
+    </header>
+
+    <!-- Main Content -->
+    <main class="content-container">
+
+        <!-- Featured Image -->
+        <div class="featured-image fade-in">
+            <div class="featured-image-placeholder">
+                <i class="fas fa-laptop-code"></i>
+            </div>
+        </div>
+        <p style="text-align: center; font-style: italic; color: #666; margin-bottom: 2rem;">Gambar 3.1: Transformasi Pembelajaran di Era Digital melalui Penguasaan Media</p>
+
+        <!-- Pengantar Argumentatif -->
+        <div class="topic-section fade-in">
+            <h2><i class="fas fa-quote-left"></i> Mengapa Media Pembelajaran Menjadi Keniscayaan?</h2>
+            
+            <p>Di era Revolusi Industri 4.0 dan Society 5.0, penguasaan media pembelajaran bukan lagi sekadar pilihan, melainkan <strong>keniscayaan profesional</strong> bagi setiap guru madrasah. Generasi Z dan Alpha yang merupakan digital natives memiliki karakteristik belajar yang berbeda secara fundamental dengan generasi sebelumnya. Mereka tumbuh dalam ekosistem digital yang serba cepat, visual, dan interaktif.</p>
+
+            <p>Penelitian dari <em>Journal of Educational Psychology</em> menunjukkan bahwa integrasi media pembelajaran yang tepat dapat meningkatkan retensi memori siswa hingga <strong>65%</strong> dibandingkan metode konvensional. Lebih jauh, studi dari <em>Association for Educational Communications and Technology</em> (AECT) menemukan bahwa pembelajaran berbasis multimedia mampu meningkatkan motivasi intrinsik siswa sebesar <strong>40-70%</strong>.</p>
+
+            <div class="quote-box">
+                <p>Media pembelajaran bukan sekadar alat bantu, melainkan jembatan kognitif yang menghubungkan konsep abstrak dengan pemahaman konkret, mengubah ruang kelas dari tempat transfer informasi menjadi laboratorium pengalaman belajar.</p>
+                <span class="quote-author">— Edgar Dale, dalam Cone of Experience</span>
+            </div>
+
+            <div class="stat-grid">
+                <div class="stat-card">
+                    <span class="stat-number">65%</span>
+                    <span class="stat-label">Peningkatan Retensi Memori dengan Multimedia</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">70%</span>
+                    <span class="stat-label">Peningkatan Motivasi Intrinsik Siswa</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">3x</span>
+                    <span class="stat-label">Lebih Cepat Pemahaman Konsep Abstrak</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">85%</span>
+                    <span class="stat-label">Siswa Lebih Aktif dengan Media Interaktif</span>
+                </div>
+            </div>
+
+            <p>Argumen ini diperkuat oleh fakta bahwa madrasah sebagai lembaga pendidikan berbasis Islam memiliki tantangan unik: bagaimana mengintegrasikan nilai-nilai keislaman dengan teknologi modern tanpa kehilangan esensi pedagogisnya. Di sinilah peran guru madrasah menjadi sangat strategis — bukan hanya sebagai pengguna teknologi, tetapi sebagai <strong>kurator konten</strong> yang mampu menyaring, mengadaptasi, dan mengontekstualisasikan media pembelajaran sesuai dengan nilai-nilai madrasah.</p>
+        </div>
+
+        <!-- BAGIAN A: SOSOK NYATA -->
+        <article class="topic-section fade-in">
+            <span class="topic-number">BAGIAN A</span>
+            <h2><i class="fas fa-award"></i> Sosok Nyata: Guru Inovatif Penerima Penghargaan</h2>
+            
+            <p>Untuk memberikan inspirasi konkret, bab ini menghadirkan tiga sosok guru inspiratif dari berbagai penjuru Indonesia yang telah membuktikan bahwa keterbatasan geografis dan fasilitas bukanlah penghalang untuk menjadi guru inovatif. Mereka adalah bukti nyata bahwa <strong>guru madrasah dapat menjadi agen perubahan</strong> melalui penguasaan media pembelajaran.</p>
+
+            <div class="callout-box">
+                <h4><i class="fas fa-lightbulb"></i> Mengapa Kisah Mereka Penting?</h4>
+                <p style="margin: 0;">Kisah ketiga guru ini bukan sekadar cerita sukses, melainkan <strong>bukti empiris</strong> bahwa penguasaan media pembelajaran yang dipadukan dengan kreativitas dan dedikasi dapat menghasilkan transformasi pendidikan yang nyata. Mereka membuktikan bahwa inovasi tidak harus mahal, tetapi harus bermakna.</p>
+            </div>
+
+            <div class="profile-grid">
+                <!-- Profile 1: Nurul Afifah -->
+                <div class="profile-card">
+                    <div class="profile-header">
+                        <div class="profile-avatar">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <h3>Nurul Afifah</h3>
+                        <p>Guru di Bojonegoro, Jawa Timur</p>
+                    </div>
+                    <div class="profile-body">
+                        <h4><i class="fas fa-star"></i> Inovasi yang Dilahirkan</h4>
+                        <p>Nurul Afifah adalah contoh nyata bahwa guru di daerah pelosok pun dapat menciptakan inovasi pembelajaran yang berdampak nasional. Berangkat dari keprihatinan terhadap rendahnya minat baca siswa di madrasahnya, ia mengembangkan <strong>media pembelajaran berbasis kearifan lokal</strong> yang mengintegrasikan cerita rakyat Bojonegoro dengan materi kurikulum.</p>
+                        
+                        <p>Melalui pendekatan <em>storytelling digital</em>, Nurul menciptakan konten audiovisual yang tidak hanya edukatif tetapi juga menanamkan nilai-nilai karakter Islam. Hasilnya, minat baca siswa meningkat drastis dan prestasi akademik mengalami lonjakan signifikan.</p>
+
+                        <div class="profile-achievement">
+                            <strong><i class="fas fa-trophy"></i> Pencapaian</strong>
+                            Penerima penghargaan sebagai Guru Inovatif tingkat nasional atas kontribusinya dalam mengembangkan media pembelajaran berbasis budaya lokal yang relevan dengan konteks madrasah.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile 2: Eka Widyastuti -->
+                <div class="profile-card">
+                    <div class="profile-header">
+                        <div class="profile-avatar">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                        </div>
+                        <h3>Eka Widyastuti</h3>
+                        <p>Guru SMP di Lampung</p>
+                    </div>
+                    <div class="profile-body">
+                        <h4><i class="fas fa-star"></i> Inovasi yang Dilahirkan</h4>
+                        <p>Eka Widyastuti menghadirkan terobosan dalam pembelajaran sains di madrasah tsanawiyah. Dengan keterbatasan laboratorium, ia mengembangkan <strong>virtual lab</strong> menggunakan aplikasi sederhana yang memungkinkan siswa melakukan eksperimen ilmiah secara digital. Pendekatan ini tidak hanya menghemat biaya, tetapi juga memberikan pengalaman belajar yang lebih aman dan berulang.</p>
+
+                        <p>Inovasi Eka menunjukkan bahwa <strong>kreativitas guru mampu mengatasi keterbatasan infrastruktur</strong>. Melalui YouTube channel edukatifnya, ia juga berbagi praktik baik kepada rekan sejawat di seluruh Indonesia, menciptakan efek multiplier yang luar biasa.</p>
+
+                        <div class="profile-achievement">
+                            <strong><i class="fas fa-trophy"></i> Pencapaian</strong>
+                            Dikenal sebagai pelopor virtual lab untuk madrasah, karyanya diadopsi oleh berbagai madrasah di Lampung dan sekitarnya sebagai media pembelajaran standar.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile 3: Lili Gusni -->
+                <div class="profile-card">
+                    <div class="profile-header">
+                        <div class="profile-avatar">
+                            <i class="fas fa-school"></i>
+                        </div>
+                        <h3>Lili Gusni</h3>
+                        <p>Guru SDN di Batu Bara, Sumatera Utara</p>
+                    </div>
+                    <div class="profile-body">
+                        <h4><i class="fas fa-star"></i> Inovasi yang Dilahirkan</h4>
+                        <p>Lili Gusni membuktikan bahwa di tengah keterbatasan akses internet di daerah terpencil, guru tetap dapat berinovasi. Ia mengembangkan <strong>media pembelajaran offline berbasis Android</strong> yang dapat dijalankan tanpa koneksi internet. Aplikasi ini memuat materi lengkap, kuis interaktif, dan video pembelajaran yang dapat diunduh sekali dan digunakan berulang kali.</p>
+
+                        <p>Kejeniusan Lili terletak pada kemampuannya <strong>menerjemahkan teknologi tinggi menjadi solusi rendah hambatan</strong>. Ia memahami bahwa tidak semua madrasah memiliki akses internet yang stabil, sehingga menciptakan solusi yang inklusif dan dapat diadopsi oleh madrasah di berbagai kondisi.</p>
+
+                        <div class="profile-achievement">
+                            <strong><i class="fas fa-trophy"></i> Pencapaian</strong>
+                            Aplikasinya telah diunduh oleh ribuan guru di daerah 3T (Tertinggal, Terdepan, Terluar) dan menjadi rujukan nasional dalam pengembangan media pembelajaran offline.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="callout-box">
+                <h4><i class="fas fa-chart-line"></i> Pelajaran dari Ketiga Sosok Inspiratif</h4>
+                <ul>
+                    <li><strong>Kontekstualisasi:</strong> Media pembelajaran harus sesuai dengan kondisi lokal dan kebutuhan siswa</li>
+                    <li><strong>Kreativitas Tanpa Batas:</strong> Keterbatasan bukan penghalang, melainkan pemicu inovasi</li>
+                    <li><strong>Dampak Berkelanjutan:</strong> Inovasi yang baik dapat direplikasi dan memberikan manfaat jangka panjang</li>
+                    <li><strong>Kolaborasi Terbuka:</strong> Berbagi praktik baik memperluas dampak positif pendidikan</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- BAGIAN B: PAHAM JENIS MEDIA -->
+        <article class="topic-section fade-in">
+            <span class="topic-number">BAGIAN B</span>
+            <h2><i class="fas fa-photo-video"></i> Paham Jenis Media (Multimedia)</h2>
+            
+            <p>Langkah pertama menuju penguasaan media pembelajaran adalah <strong>pemahaman komprehensif tentang tipologi media</strong>. Guru tidak dapat memilih media yang tepat jika tidak memahami karakteristik, kekuatan, dan keterbatasan setiap jenis media. Pengetahuan ini menjadi fondasi kritis dalam merancang pembelajaran yang efektif.</p>
+
+            <p>Dalam taksonomi media pembelajaran, kita mengenal berbagai klasifikasi berdasarkan modalitas sensorik, interaktivitas, dan fungsi pedagogisnya. Seorang guru madrasah yang profesional harus menguasai minimal tiga hingga empat jenis media utama untuk menciptakan variasi pembelajaran yang kaya.</p>
+
+            <h3 class="table-title">Klasifikasi Media Pembelajaran</h3>
+            <div class="table-container">
+                <table class="luxury-table">
+                    <thead>
+                        <tr>
+                            <th>Kategori Media</th>
+                            <th>Jenis Media</th>
+                            <th>Karakteristik Utama</th>
+                            <th>Kelebihan</th>
+                            <th>Keterbatasan</th>
+                            <th>Contoh Aplikasi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="3"><strong>Media Visual</strong></td>
+                            <td>Gambar/Foto</td>
+                            <td>Statis, dua dimensi</td>
+                            <td>Mudah diproduksi, murah</td>
+                            <td>Tidak interaktif</td>
+                            <td>Canva, Photoshop</td>
+                        </tr>
+                        <tr>
+                            <td>Infografis</td>
+                            <td>Visualisasi data</td>
+                            <td>Menyederhanakan informasi kompleks</td>
+                            <td>Memerlukan desain yang baik</td>
+                            <td>Piktochart, Venngage</td>
+                        </tr>
+                        <tr>
+                            <td>Diagram/Peta Konsep</td>
+                            <td>Struktur hierarkis</td>
+                            <td>Mengorganisasi pengetahuan</td>
+                            <td>Abstrak bagi pemula</td>
+                            <td>MindMeister, XMind</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="3"><strong>Media Audio</strong></td>
+                            <td>Podcast</td>
+                            <td>Audio digital</td>
+                            <td>Fleksibel, dapat didengar kapan saja</td>
+                            <td>Hanya modalitas pendengaran</td>
+                            <td>Anchor, Spotify</td>
+                        </tr>
+                        <tr>
+                            <td>Rekaman Suara</td>
+                            <td>Audio sederhana</td>
+                            <td>Mudah diproduksi</td>
+                            <td>Kurang menarik visual</td>
+                            <td>Audacity, Voice Recorder</td>
+                        </tr>
+                        <tr>
+                            <td>Musik Edukatif</td>
+                            <td>Lagu pembelajaran</td>
+                            <td>Meningkatkan memori</td>
+                            <td>Memerlukan kreativitas tinggi</td>
+                            <td>GarageBand, BandLab</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="3"><strong>Media Video</strong></td>
+                            <td>Video Pembelajaran</td>
+                            <td>Audiovisual dinamis</td>
+                            <td>Menarik, komprehensif</td>
+                            <td>Memerlukan produksi</td>
+                            <td>Camtasia, Filmora</td>
+                        </tr>
+                        <tr>
+                            <td>Animasi</td>
+                            <td>Grafis bergerak</td>
+                            <td>Menjelaskan konsep abstrak</td>
+                            <td>Produksi kompleks</td>
+                            <td>After Effects, Vyond</td>
+                        </tr>
+                        <tr>
+                            <td>Screencast</td>
+                            <td>Rekaman layar</td>
+                            <td>Demonstrasi praktis</td>
+                            <td>Kurang personal</td>
+                            <td>OBS, Loom</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="3"><strong>Media Interaktif</strong></td>
+                            <td>Kuis Online</td>
+                            <td>Umpan balik instan</td>
+                            <td>Meningkatkan engagement</td>
+                            <td>Memerlukan internet</td>
+                            <td>Kahoot, Quizizz</td>
+                        </tr>
+                        <tr>
+                            <td>Game Edukatif</td>
+                            <td>Pembelajaran berbasis permainan</td>
+                            <td>Menyenangkan, memotivasi</td>
+                            <td>Produksi mahal</td>
+                            <td>Wordwall, Educaplay</td>
+                        </tr>
+                        <tr>
+                            <td>Simulasi Virtual</td>
+                            <td>Lingkungan virtual</td>
+                            <td>Eksperimen tanpa risiko</td>
+                            <td>Teknologi tinggi</td>
+                            <td>PhET, Labster</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2"><strong>Media Sosial</strong></td>
+                            <td>Platform Kolaborasi</td>
+                            <td>Komunikasi digital</td>
+                            <td>Kolaborasi real-time</td>
+                            <td>Distraksi potensial</td>
+                            <td>Google Classroom, Padlet</td>
+                        </tr>
+                        <tr>
+                            <td>Blog/Vlog Edukatif</td>
+                            <td>Konten buatan pengguna</td>
+                            <td>Dokumentasi pembelajaran</td>
+                            <td>Memerlukan konsistensi</td>
+                            <td>WordPress, YouTube</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="image-gallery">
+                <div class="image-card">
+                    <div class="image-placeholder">
+                        <i class="fas fa-images"></i>
+                    </div>
+                    <div class="image-caption">Gambar 3.2: Media visual untuk penyederhanaan konsep</div>
+                </div>
+                <div class="image-card">
+                    <div class="image-placeholder">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <div class="image-caption">Gambar 3.3: Video pembelajaran interaktif</div>
+                </div>
+                <div class="image-card">
+                    <div class="image-placeholder">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <div class="image-caption">Gambar 3.4: Game edukatif untuk engagement siswa</div>
+                </div>
+            </div>
+
+            <div class="callout-box">
+                <h4><i class="fas fa-exclamation-circle"></i> Argumen Kritis: Mengapa Guru Harus Menguasai Minimal 4 Jenis Media?</h4>
+                <ul>
+                    <li><strong>Diversitas Gaya Belajar:</strong> Siswa memiliki preferensi belajar yang berbeda (visual, auditori, kinestetik)</li>
+                    <li><strong>Variasi Materi:</strong> Setiap materi memerlukan pendekatan media yang berbeda</li>
+                    <li><strong>Adaptasi Konteks:</strong> Kondisi kelas dan fasilitas yang berbeda memerlukan fleksibilitas</li>
+                    <li><strong>Prevention of Boredom:</strong> Variasi media mencegah kejenuhan dan menjaga motivasi</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- BAGIAN C: TPACK -->
+        <article class="topic-section fade-in">
+            <span class="topic-number">BAGIAN C</span>
+            <h2><i class="fas fa-project-diagram"></i> Menerapkan Prinsip TPACK</h2>
+            
+            <p>Framework <strong>TPACK (Technological Pedagogical Content Knowledge)</strong> yang dikembangkan oleh Mishra dan Koehler (2006) menjadi landasan teoretis terpenting dalam integrasi teknologi pembelajaran. Framework ini menegaskan bahwa penguasaan teknologi semata tidak cukup — guru harus memahami <strong>interseksi antara teknologi, pedagogi, dan konten</strong> untuk menciptakan pembelajaran yang bermakna.</p>
+
+            <p>Dalam konteks madrasah, TPACK memiliki dimensi tambahan: integrasi nilai-nilai keislaman. Guru madrasah tidak hanya mengajarkan konten akademik, tetapi juga menanamkan nilai-nilai spiritual. Oleh karena itu, teknologi yang dipilih harus mampu <strong>menguatkan, bukan melemahkan</strong>, dimensi spiritual pembelajaran.</p>
+
+            <!-- TPACK Framework Visual -->
+            <div class="tpack-framework">
+                <div class="tpack-circle">
+                    <div class="tpack-item tpack-t">
+                        <i class="fas fa-laptop"></i>
+                        <span>Technology</span>
+                    </div>
+                    <div class="tpack-item tpack-p">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                        <span>Pedagogy</span>
+                    </div>
+                    <div class="tpack-item tpack-c">
+                        <i class="fas fa-book-quran"></i>
+                        <span>Content</span>
+                    </div>
+                    <div class="tpack-center">
+                        TPACK
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="table-title">Tiga Komponen Utama TPACK</h3>
+            <div class="table-container">
+                <table class="luxury-table">
+                    <thead>
+                        <tr>
+                            <th>Komponen</th>
+                            <th>Definisi</th>
+                            <th>Pertanyaan Kunci</th>
+                            <th>Implementasi di Madrasah</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>TK (Technology Knowledge)</strong></td>
+                            <td>Pengetahuan tentang berbagai teknologi dan operasionalnya</td>
+                            <td>Teknologi apa yang tersedia? Bagaimana cara menggunakannya?</td>
+                            <td>Menguasai aplikasi pembelajaran, platform digital, dan alat produksi konten</td>
+                        </tr>
+                        <tr>
+                            <td><strong>PK (Pedagogical Knowledge)</strong></td>
+                            <td>Pengetahuan tentang metode dan proses pembelajaran</td>
+                            <td>Bagaimana siswa belajar? Metode apa yang paling efektif?</td>
+                            <td>Memahami teori belajar, strategi diferensiasi, dan asesmen autentik</td>
+                        </tr>
+                        <tr>
+                            <td><strong>CK (Content Knowledge)</strong></td>
+                            <td>Pengetahuan tentang substansi materi yang diajarkan</td>
+                            <td>Apa yang harus diajarkan? Bagaimana struktur keilmuannya?</td>
+                            <td>Menguasai materi ajar, kurikulum, dan integrasi nilai Islam</td>
+                        </tr>
+                        <tr>
+                            <td><strong>TPK (Technological Pedagogical Knowledge)</strong></td>
+                            <td>Pemahaman bagaimana teknologi dapat mendukung metode pembelajaran</td>
+                            <td>Bagaimana teknologi mengubah cara mengajar?</td>
+                            <td>Menggunakan LMS untuk pembelajaran blended, flip classroom</td>
+                        </tr>
+                        <tr>
+                            <td><strong>TCK (Technological Content Knowledge)</strong></td>
+                            <td>Pemahaman bagaimana teknologi dapat merepresentasikan konten</td>
+                            <td>Bagaimana teknologi membantu penyajian materi?</td>
+                            <td>Menggunakan simulasi untuk konsep abstrak, animasi untuk proses</td>
+                        </tr>
+                        <tr>
+                            <td><strong>PCK (Pedagogical Content Knowledge)</strong></td>
+                            <td>Pemahaman tentang cara mengajarkan konten tertentu</td>
+                            <td>Bagaimana cara terbaik mengajarkan materi ini?</td>
+                            <td>Menyusun scaffolding, menggunakan analogi, kontekstualisasi</td>
+                        </tr>
+                        <tr>
+                            <td><strong>TPACK (Integrasi Penuh)</strong></td>
+                            <td>Integrasi harmonis antara teknologi, pedagogi, dan konten</td>
+                            <td>Bagaimana menciptakan pembelajaran optimal dengan teknologi?</td>
+                            <td>Merancang pembelajaran yang memanfaatkan teknologi untuk mencapai tujuan pedagogis dan konten secara simultan</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="quote-box">
+                <p>TPACK bukan tentang menambahkan teknologi ke dalam pembelajaran, melainkan tentang <strong>mentransformasi pembelajaran</strong> melalui integrasi yang bermakna antara teknologi, pedagogi, dan konten. Teknologi harus menjadi enabler, bukan sekadar dekorasi.</p>
+                <span class="quote-author">— Mishra & Koehler, 2006</span>
+            </div>
+
+            <h3 class="table-title">Contoh Implementasi TPACK dalam Pembelajaran Madrasah</h3>
+            <div class="table-container">
+                <table class="luxury-table">
+                    <thead>
+                        <tr>
+                            <th>Mata Pelajaran</th>
+                            <th>Konten (CK)</th>
+                            <th>Pedagogi (PK)</th>
+                            <th>Teknologi (TK)</th>
+                            <th>Integrasi TPACK</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Fiqih</strong></td>
+                            <td>Tata cara shalat</td>
+                            <td>Demonstrasi dan praktik</td>
+                            <td>Video 360°, AR</td>
+                            <td>Siswa menonton video 360° gerakan shalat dari berbagai sudut, kemudian mempraktikkan dengan bimbingan guru</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Sejarah Islam</strong></td>
+                            <td>Peradaban Islam</td>
+                            <td>Storytelling dan analisis</td>
+                            <td>Virtual tour, timeline interaktif</td>
+                            <td>Siswa melakukan virtual tour ke situs bersejarah Islam, kemudian menganalisis dampaknya dalam timeline interaktif</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Bahasa Arab</strong></td>
+                            <td>Kosakata dan nahwu</td>
+                            <td>Drill dan konteks</td>
+                            <td>Flashcard digital, chatbot</td>
+                            <td>Siswa menggunakan flashcard digital untuk menghafal kosakata, kemudian berlatih percakapan dengan chatbot bahasa Arab</td>
+                        </tr>
+                        <tr>
+                            <td><strong>IPA</strong></td>
+                            <td>Sistem tata surya</td>
+                            <td>Inquiry dan eksperimen</td>
+                            <td>Simulasi 3D, VR</td>
+                            <td>Siswa mengeksplorasi tata surya melalui simulasi 3D, kemudian melakukan inquiry tentang fenomena astronomi</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="callout-box">
+                <h4><i class="fas fa-exclamation-triangle"></i> Peringatan Kritis: Jebakan Teknologi</h4>
+                <p>Banyak guru terjebak dalam <strong>technocentrism</strong> — menggunakan teknologi hanya karena tersedia, bukan karena pedagogis. Ingat: <em>"Technology is a tool, not a teacher."</em> Sebelum memilih teknologi, tanyakan terlebih dahulu: <strong>Apa tujuan pedagogisnya? Bagaimana teknologi ini membantu mencapai tujuan tersebut?</strong></p>
+            </div>
+        </article>
+
+        <!-- BAGIAN D: TEPAT MEMILIH MEDIA -->
+        <article class="topic-section fade-in">
+            <span class="topic-number">BAGIAN D</span>
+            <h2><i class="fas fa-bullseye"></i> Tepat Memilih Media</h2>
+            
+            <p>Memilih media pembelajaran yang tepat adalah <strong>seni dan sains</strong> yang memerlukan pertimbangan multidimensi. Kesalahan dalam pemilihan media dapat berakibat fatal: siswa tidak tertarik, konsep tidak tersampaikan, atau bahkan miskonsepsi terbentuk. Oleh karena itu, guru perlu memiliki <strong>kerangka keputusan sistematis</strong> dalam memilih media.</p>
+
+            <p>Argumen utama di balik pemilihan media yang tepat adalah <strong>prinsip alignment</strong> — keselarasan antara tujuan pembelajaran, karakteristik siswa, materi ajar, dan media yang digunakan. Ketika keempat elemen ini selaras, pembelajaran menjadi optimal. Ketika tidak, terjadi disonansi yang menghambat proses belajar.</p>
+
+            <h3 class="table-title">7 Kriteria Pemilihan Media Pembelajaran</h3>
+            <div class="table-container">
+                <table class="luxury-table">
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Kriteria</th>
+                            <th>Pertanyaan Evaluatif</th>
+                            <th>Indikator Keberhasilan</th>
+                            <th>Contoh Penerapan</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td><strong>Visi dan Tujuan Pembelajaran</strong></td>
+                            <td>Apakah media mendukung pencapaian tujuan pembelajaran?</td>
+                            <td>Media secara langsung berkontribusi pada pencapaian KD/indikator</td>
+                            <td>Video demonstrasi untuk tujuan psikomotorik</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td><strong>Karakteristik Peserta Didik</strong></td>
+                            <td>Apakah media sesuai dengan usia, gaya belajar, dan latar belakang siswa?</td>
+                            <td>Siswa dapat mengakses dan memahami media dengan mudah</td>
+                            <td>Animasi kartun untuk siswa SD, infografis untuk SMA</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td><strong>Kesesuaian dengan Materi</strong></td>
+                            <td>Apakah media cocok dengan jenis dan kompleksitas materi?</td>
+                            <td>Media mampu merepresentasikan materi secara akurat</td>
+                            <td>Simulasi untuk konsep abstrak, video untuk prosedur</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td><strong>Ketersediaan Sumber Daya</strong></td>
+                            <td>Apakah guru memiliki waktu, biaya, dan keterampilan untuk memproduksi/menggunakan media?</td>
+                            <td>Media dapat diproduksi/digunakan dalam batas sumber daya yang ada</td>
+                            <td>PowerPoint untuk guru pemula, video editing untuk yang mahir</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td><strong>Kualitas Teknis</strong></td>
+                            <td>Apakah media memiliki kualitas visual, audio, dan interaktivitas yang memadai?</td>
+                            <td>Media terlihat profesional dan berfungsi dengan baik</td>
+                            <td>Video dengan resolusi HD, audio yang jernih</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td><strong>Aksesibilitas</strong></td>
+                            <td>Apakah media dapat diakses oleh semua siswa, termasuk yang berkebutuhan khusus?</td>
+                            <td>Semua siswa dapat mengakses dan menggunakan media</td>
+                            <td>Subtitle untuk video, alt text untuk gambar</td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td><strong>Nilai Tambah Pedagogis</strong></td>
+                            <td>Apakah media memberikan nilai tambah dibandingkan metode konvensional?</td>
+                            <td>Hasil belajar atau engagement siswa meningkat signifikan</td>
+                            <td>Kuis interaktif meningkatkan partisipasi aktif</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 class="table-title">Matriks Keputusan Pemilihan Media</h3>
+            <div class="table-container">
+                <table class="luxury-table">
+                    <thead>
+                        <tr>
+                            <th>Jenis Materi</th>
+                            <th>Media yang Direkomendasikan</th>
+                            <th>Media yang Kurang Cocok</th>
+                            <th>Alasan</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Fakta dan Konsep</strong></td>
+                            <td>Infografis, peta konsep, flashcard</td>
+                            <td>Video panjang, game kompleks</td>
+                            <td>Fakta memerlukan visualisasi ringkas dan terstruktur</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Prosedur dan Keterampilan</strong></td>
+                            <td>Video demonstrasi, simulasi, screencast</td>
+                            <td>Teks panjang, audio saja</td>
+                            <td>Prosedur memerlukan demonstrasi visual yang dapat diulang</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Prinsip dan Teori</strong></td>
+                            <td>Animasi, simulasi interaktif, diagram</td>
+                            <td>Gambar statis, teks</td>
+                            <td>Teori abstrak memerlukan visualisasi dinamis</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Sikap dan Nilai</strong></td>
+                            <td>Video naratif, role-play, cerita interaktif</td>
+                            <td>Kuis pilihan ganda, drill</td>
+                            <td>Nilai memerlukan pendekatan emosional dan reflektif</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Proses dan Sistem</strong></td>
+                            <td>Animasi, diagram interaktif, simulasi</td>
+                            <td>Teks deskriptif</td>
+                            <td>Proses memerlukan visualisasi alur dan hubungan</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="callout-box">
+                <h4><i class="fas fa-balance-scale"></i> Prinsip Emas: Less is More</h4>
+                <p>Jangan terjebak dalam <strong>overloading media</strong>. Terlalu banyak media dalam satu sesi pembelajaran justru dapat mengganggu kognisi siswa (<em>cognitive overload</em>). Pilihlah <strong>1-2 media utama</strong> yang paling efektif untuk mencapai tujuan pembelajaran, dan gunakan media pendukung seperlunya.</p>
+            </div>
+        </article>
+
+        <!-- BAGIAN E: KREATIF BERPIKIR SOLUTIF -->
+        <article class="topic-section fade-in">
+            <span class="topic-number">BAGIAN E</span>
+            <h2><i class="fas fa-lightbulb"></i> Kreatif Berpikir Solutif</h2>
+            
+            <p>Puncak dari penguasaan media pembelajaran adalah <strong>kreativitas dalam memecahkan masalah</strong>. Guru yang kreatif tidak hanya menggunakan media yang sudah ada, tetapi mampu <strong>mengadaptasi, memodifikasi, atau bahkan menciptakan</strong> media baru untuk menjawab tantangan pembelajaran yang unik.</p>
+
+            <p>Argumen fundamental di balik kreativitas solutif adalah bahwa <strong>tidak ada satu media pun yang sempurna untuk semua situasi</strong>. Setiap konteks pembelajaran memiliki tantangan tersendiri: keterbatasan waktu, fasilitas, karakteristik siswa, atau bahkan kondisi darurat seperti pandemi. Di sinilah kreativitas guru diuji — kemampuan untuk <strong>berpikir di luar kotak</strong> dan menemukan solusi yang elegan.</p>
+
+            <h3 class="table-title">5 Strategi Berpikir Solutif dalam Pengembangan Media</h3>
+            <div class="table-container">
+                <table class="luxury-table">
+                    <thead>
+                        <tr>
+                            <th>Strategi</th>
+                            <th>Deskripsi</th>
+                            <th>Tantangan yang Diatasi</th>
+                            <th>Contoh Konkret</th>
+                            <th>Hasil yang Diharapkan</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>1. Substitusi Kreatif</strong></td>
+                            <td>Mengganti media mahal dengan alternatif sederhana yang setara fungsinya</td>
+                            <td>Keterbatasan anggaran</td>
+                            <td>Mengganti VR headset dengan cardboard VR + smartphone</td>
+                            <td>Pengalaman imersif dengan biaya 90% lebih rendah</td>
+                        </tr>
+                        <tr>
+                            <td><strong>2. Adaptasi Kontekstual</strong></td>
+                            <td>Menyesuaikan media yang ada dengan konteks lokal dan kebutuhan spesifik</td>
+                            <td>Ketidakrelevanan media generik</td>
+                            <td>Mengadaptasi game internasional dengan konten keislaman lokal</td>
+                            <td>Media yang lebih relevan dan bermakna bagi siswa</td>
+                        </tr>
+                        <tr>
+                            <td><strong>3. Integrasi Lintas Media</strong></td>
+                            <td>Menggabungkan berbagai jenis media untuk menciptakan pengalaman belajar yang kaya</td>
+                            <td>Keterbatasan satu jenis media</td>
+                            <td>Menggabungkan video, kuis interaktif, dan diskusi kelompok</td>
+                            <td>Pembelajaran multimodal yang mengakomodasi berbagai gaya belajar</td>
+                        </tr>
+                        <tr>
+                            <td><strong>4. Produksi Mandiri</strong></td>
+                            <td>Membuat media sendiri menggunakan alat yang sederhana dan mudah diakses</td>
+                            <td>Ketersediaan media yang terbatas</td>
+                            <td>Membuat video pembelajaran dengan smartphone dan aplikasi editing gratis</td>
+                            <td>Media yang sesuai dengan kebutuhan spesifik dan kontekstual</td>
+                        </tr>
+                        <tr>
+                            <td><strong>5. Kolaborasi Terbuka</strong></td>
+                            <td>Berbagi dan memodifikasi media yang dikembangkan oleh guru lain</td>
+                            <td>Beban produksi media yang berat</td>
+                            <td>Bergabung dengan komunitas guru dan berbagi media di platform terbuka</td>
+                            <td>Akses ke ribuan media berkualitas tanpa harus memproduksi dari nol</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 class="table-title">Studi Kasus: Pemecahan Masalah Kreatif</h3>
+            <div class="table-container">
+                <table class="luxury-table">
+                    <thead>
+                        <tr>
+                            <th>Tantangan</th>
+                            <th>Solusi Konvensional</th>
+                            <th>Solusi Kreatif</th>
+                            <th>Keunggulan Solusi Kreatif</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Tidak ada laboratorium IPA</td>
+                            <td>Membangun laboratorium (mahal)</td>
+                            <td>Menggunakan virtual lab dan simulasi PhET</td>
+                            <td>Biaya rendah, eksperimen dapat diulang, aman</td>
+                        </tr>
+                        <tr>
+                            <td>Siswa tidak memiliki smartphone</td>
+                            <td>Menunda pembelajaran digital</td>
+                            <td>Menggunakan komputer sekolah secara bergiliran atau media offline</td>
+                            <td>Pembelajaran tetap berjalan, inklusif</td>
+                        </tr>
+                        <tr>
+                            <td>Internet tidak stabil</td>
+                            <td>Menggunakan metode konvensional saja</td>
+                            <td>Mengunduh konten saat ada internet, menggunakan aplikasi offline</td>
+                            <td>Tetap memanfaatkan media digital tanpa bergantung koneksi</td>
+                        </tr>
+                        <tr>
+                            <td>Siswa bosan dengan metode ceramah</td>
+                            <td>Mengurangi durasi ceramah</td>
+                            <td>Flipped classroom: siswa menonton video di rumah, diskusi di kelas</td>
+                            <td>Waktu kelas untuk aktivitas bermakna, engagement meningkat</td>
+                        </tr>
+                        <tr>
+                            <td>Materi terlalu abstrak untuk dipahami</td>
+                            <td>Memberikan lebih banyak contoh</td>
+                            <td>Menggunakan AR/VR untuk visualisasi 3D konsep abstrak</td>
+                            <td>Pemahaman mendalam melalui pengalaman immersif</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="quote-box">
+                <p>Kreativitas bukanlah bakat bawaan, melainkan <strong>keterampilan yang dapat dikembangkan</strong>. Guru yang kreatif adalah guru yang terus bertanya: "Bagaimana saya bisa membuat ini lebih baik?" dan "Apa yang belum saya coba?"</p>
+                <span class="quote-author">— Sir Ken Robinson</span>
+            </div>
+
+            <div class="callout-box">
+                <h4><i class="fas fa-rocket"></i> Mindset Guru Kreatif</h4>
+                <ul>
+                    <li><strong>Growth Mindset:</strong> Percaya bahwa kemampuan dapat dikembangkan melalui usaha</li>
+                    <li><strong>Curiosity:</strong> Selalu ingin tahu dan mengeksplorasi kemungkinan baru</li>
+                    <li><strong>Risk-Taking:</strong> Berani mencoba hal baru dan belajar dari kegagalan</li>
+                    <li><strong>Collaboration:</strong> Terbuka untuk berkolaborasi dan belajar dari orang lain</li>
+                    <li><strong>Reflection:</strong> Terus-menerus mengevaluasi dan meningkatkan praktik</li>
+                </ul>
+            </div>
+
+            <div class="image-gallery">
+                <div class="image-card">
+                    <div class="image-placeholder">
+                        <i class="fas fa-puzzle-piece"></i>
+                    </div>
+                    <div class="image-caption">Gambar 3.5: Kreativitas dalam memecahkan masalah pembelajaran</div>
+                </div>
+                <div class="image-card">
+                    <div class="image-placeholder">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <div class="image-caption">Gambar 3.6: Adaptasi media sederhana menjadi solusi efektif</div>
+                </div>
+                <div class="image-card">
+                    <div class="image-placeholder">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="image-caption">Gambar 3.7: Kolaborasi guru dalam pengembangan media</div>
+                </div>
+            </div>
+        </article>
+
+        <!-- Penutup Bab III -->
+        <article class="topic-section fade-in">
+            <h2><i class="fas fa-flag-checkered"></i> Refleksi Akhir Bab</h2>
+            
+            <p>Penguasaan media pembelajaran bukan tujuan akhir, melainkan <strong>alat untuk mencapai tujuan yang lebih besar</strong>: menciptakan pembelajaran yang bermakna, transformatif, dan membahagiakan bagi peserta didik. Guru madrasah yang menguasai media pembelajaran adalah guru yang mampu <strong>menjembatani tradisi dan modernitas</strong>, mengintegrasikan nilai-nilai luhur Islam dengan teknologi terkini.</p>
+
+            <p>Empat pilar yang telah dibahas dalam bab ini — memahami jenis media, menerapkan TPACK, tepat memilih media, dan kreatif berpikir solutif — merupakan <strong>kompetensi yang saling melengkapi</strong>. Tidak ada satu pilar pun yang dapat berdiri sendiri. Guru yang profesional harus menguasai keempatnya secara simultan untuk menciptakan pembelajaran yang optimal.</p>
+
+            <div class="callout-box">
+                <h4><i class="fas fa-star"></i> Pesan Penutup</h4>
+                <p><em>"Guru yang hebat bukan diukur dari seberapa canggih teknologi yang digunakannya, tetapi dari seberapa bermakna pembelajaran yang diciptakannya. Teknologi hanyalah alat; guru adalah jiwanya."</em></p>
+            </div>
+        </article>
+
+        <!-- References Section -->
+        <section class="references-section fade-in">
+            <h2><i class="fas fa-book"></i> Daftar Referensi</h2>
+            <ol class="reference-list">
+                <li>Mishra, P., & Koehler, M. J. (2006). Technological Pedagogical Content Knowledge: A Framework for Teacher Knowledge. <em>Teachers College Record</em>, 108(6), 1017-1054.</li>
+                <li>Dale, E. (1969). <em>Audiovisual Methods in Teaching</em>. New York: Dryden Press.</li>
+                <li>Smaldino, S. E., Lowther, D. L., & Mims, C. (2019). <em>Instructional Technology and Media for Learning</em> (12th ed.). New York: Pearson.</li>
+                <li>Mayer, R. E. (2014). <em>The Cambridge Handbook of Multimedia Learning</em> (2nd ed.). Cambridge: Cambridge University Press.</li>
+                <li>Clark, R. C., & Mayer, R. E. (2016). <em>E-Learning and the Science of Instruction</em> (4th ed.). San Francisco: Wiley.</li>
+                <li>Puentedura, R. R. (2014). SAMR and Bloom's Taxonomy: Meet, Talk, and Collaborate. <em>Retrieved from Hippo Campuses</em>.</li>
+                <li>Harris, J., Grandgenett, N., & Hofer, M. (2010). Testing a TPACK-based Technology Integration Observational Rubric. <em>Society for Information Technology & Teacher Education International Conference</em>, 338-345.</li>
+                <li>Kemenag RI. (2020). <em>Pedoman Pembelajaran Berbasis Teknologi di Madrasah</em>. Jakarta: Direktorat Jenderal Pendidikan Islam.</li>
+                <li>Association for Educational Communications and Technology (AECT). (2020). <em>Improving Learning Through Technology: Research Findings</em>. AECT Publications.</li>
+                <li>Sweller, J. (2011). Cognitive Load Theory. <em>Psychology of Learning and Motivation</em>, 55, 37-76.</li>
+                <li>Jonassen, D. H. (2011). <em>Learning to Solve Problems: A Handbook for Designing Problem-Solving Learning Environments</em>. New York: Routledge.</li>
+                <li>Robinson, K. (2011). <em>Out of Our Minds: Learning to be Creative</em> (2nd ed.). Chichester: Capstone.</li>
+                <li>Warschauer, M. (2017). <em>Technology and Social Inclusion: Rethinking the Digital Divide</em>. Cambridge: MIT Press.</li>
+                <li>Dirjen Pendis Kemenag RI. (2021). <em>Modul Pelatihan TPACK untuk Guru Madrasah</em>. Jakarta: Direktorat KSKK Madrasah.</li>
+                <li>Anderson, T., & Dron, J. (2011). Three Generations of Distance Education Pedagogy. <em>The International Review of Research in Open and Distance Learning</em>, 12(3), 80-97.</li>
+            </ol>
+        </section>
+
+        <!-- Navigation to Next Chapter / Back -->
+        <div style="text-align: center; margin-top: 4rem; padding: 2rem; background: var(--white); border-radius: 8px; box-shadow: var(--shadow-soft);">
+            <p class="luxury-text" style="margin-bottom: 1rem;">AKHIR PERJALANAN</p>
+            <p style="color: #666; margin-bottom: 1.5rem; font-style: italic;">Anda telah menyelesaikan Bab III. Kembali ke beranda untuk menjelajahi bagian lain dari buku ini.</p>
+            <a href="index.html" class="btn-back" style="background: var(--emerald-dark); color: var(--gold-light); border: none; padding: 1rem 2.5rem; font-size: 1rem;">
+                <i class="fas fa-home" style="margin-right: 8px;"></i> KEMBALI KE BERANDA
+            </a>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-logo">GURU MADRASAH</div>
+        <p>Ditulis oleh <strong>Indra Jaya</strong></p>
+        <p>Hubungi Penulis: <a href="mailto:indra75jaya@gmail.com">indra75jaya@gmail.com</a></p>
+        <br>
+        <p style="font-size: 0.8rem; opacity: 0.6;">&copy; 2026 Indra Jaya. Hak Cipta Dilindungi Undang-Undang.</p>
+    </footer>
+
+    <!-- Script untuk Animasi Scroll -->
+    <script>
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

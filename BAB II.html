@@ -1,0 +1,1462 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bab II: Kompetensi Guru Madrasah | Guru Madrasah</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --gold-light: #F4E8C1;
+            --emerald: #064E3B;
+            --emerald-dark: #022C22;
+            --charcoal: #1A1A1A;
+            --cream: #F9F7F2;
+            --white: #FFFFFF;
+            --shadow-soft: 0 10px 40px rgba(0, 0, 0, 0.08);
+            --shadow-luxury: 0 20px 60px rgba(6, 78, 59, 0.15);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--cream);
+            color: var(--charcoal);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            color: var(--emerald-dark);
+        }
+
+        .luxury-text {
+            font-family: 'Cinzel', serif;
+            color: var(--gold);
+            letter-spacing: 2px;
+        }
+
+        /* --- Navigation --- */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(249, 247, 242, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1.2rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .logo {
+            font-family: 'Cinzel', serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--emerald-dark);
+            text-decoration: none;
+        }
+
+        .logo span { color: var(--gold); }
+
+        .btn-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.6rem 1.5rem;
+            background: transparent;
+            color: var(--emerald-dark);
+            text-decoration: none;
+            font-family: 'Cinzel', serif;
+            font-weight: 600;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            border: 1px solid var(--emerald-dark);
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-back:hover {
+            background: var(--emerald-dark);
+            color: var(--gold);
+            border-color: var(--gold);
+        }
+
+        /* --- Header Section --- */
+        .chapter-header {
+            padding: 10rem 5% 4rem;
+            background: linear-gradient(135deg, var(--emerald-dark) 0%, var(--emerald) 100%);
+            color: var(--white);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .chapter-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d4af37' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .chapter-header h1 {
+            font-size: 3.5rem;
+            color: var(--gold-light);
+            margin-bottom: 1rem;
+            position: relative;
+        }
+
+        .chapter-header p {
+            font-size: 1.2rem;
+            font-weight: 300;
+            max-width: 700px;
+            margin: 0 auto;
+            opacity: 0.9;
+            position: relative;
+        }
+
+        /* --- Content Section --- */
+        .content-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 4rem 5%;
+        }
+
+        .competency-section {
+            background: var(--white);
+            border-radius: 8px;
+            padding: 3rem;
+            margin-bottom: 3rem;
+            box-shadow: var(--shadow-soft);
+            border-left: 4px solid var(--gold);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .competency-section:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-luxury);
+        }
+
+        .competency-number {
+            font-family: 'Cinzel', serif;
+            font-size: 1rem;
+            color: var(--gold);
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .competency-section h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: var(--emerald-dark);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .competency-section h2 i {
+            color: var(--gold);
+            font-size: 1.6rem;
+        }
+
+        .competency-section p {
+            color: #555;
+            margin-bottom: 1.5rem;
+            text-align: justify;
+        }
+
+        .competency-intro {
+            font-size: 1.05rem;
+            color: #555;
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: var(--cream);
+            border-radius: 8px;
+            border-left: 3px solid var(--gold);
+            font-style: italic;
+        }
+
+        /* --- Quote Box --- */
+        .quote-box {
+            background: linear-gradient(135deg, var(--cream) 0%, var(--gold-light) 100%);
+            padding: 2rem;
+            border-radius: 8px;
+            border-left: 5px solid var(--gold);
+            margin: 2rem 0;
+            position: relative;
+            font-style: italic;
+        }
+
+        .quote-box::before {
+            content: '\201C';
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            color: var(--gold);
+            position: absolute;
+            top: -10px;
+            left: 20px;
+            opacity: 0.5;
+        }
+
+        .quote-box p {
+            font-size: 1.1rem;
+            color: var(--emerald-dark);
+            padding-left: 2rem;
+            margin: 0;
+        }
+
+        .quote-box .quote-author {
+            display: block;
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            color: var(--gold);
+            font-style: normal;
+            font-weight: 600;
+            text-align: right;
+        }
+
+        /* --- Callout Box --- */
+        .callout-box {
+            background: var(--cream);
+            padding: 1.5rem 2rem;
+            border-radius: 8px;
+            border: 2px dashed var(--gold);
+            margin: 2rem 0;
+        }
+
+        .callout-box h4 {
+            color: var(--emerald);
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .callout-box h4 i {
+            color: var(--gold);
+        }
+
+        .callout-box ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .callout-box ul li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: #555;
+        }
+
+        .callout-box ul li::before {
+            content: '\f00c';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+            font-size: 0.8rem;
+        }
+
+        /* --- Stat Box --- */
+        .stat-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, var(--emerald-dark) 0%, var(--emerald) 100%);
+            color: var(--white);
+            padding: 2rem 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: var(--shadow-soft);
+            transition: transform 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .stat-number {
+            font-family: 'Cinzel', serif;
+            font-size: 2.5rem;
+            color: var(--gold);
+            font-weight: 700;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        /* --- Aspect Grid --- */
+        .aspect-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .aspect-card {
+            background: var(--cream);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .aspect-card:hover {
+            background: var(--gold-light);
+            transform: scale(1.02);
+        }
+
+        .aspect-card h3 {
+            font-size: 1.1rem;
+            color: var(--emerald);
+            margin-bottom: 0.8rem;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .aspect-card h3 i {
+            color: var(--gold);
+            font-size: 0.9rem;
+        }
+
+        .aspect-card p {
+            font-size: 0.95rem;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 0.8rem;
+        }
+
+        .aspect-card ul {
+            list-style: none;
+            margin-top: 0.8rem;
+        }
+
+        .aspect-card ul li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .aspect-card ul li::before {
+            content: '\f00c';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            color: var(--emerald);
+            font-size: 0.7rem;
+        }
+
+        /* --- Four Pillars Diagram --- */
+        .pillars-diagram {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            margin: 3rem 0;
+            position: relative;
+        }
+
+        .pillar-card {
+            background: linear-gradient(135deg, var(--emerald-dark) 0%, var(--emerald) 100%);
+            color: var(--white);
+            padding: 2rem 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: var(--shadow-luxury);
+            transition: transform 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .pillar-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--gold);
+        }
+
+        .pillar-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .pillar-icon {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: var(--gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            color: var(--emerald-dark);
+            font-size: 1.8rem;
+        }
+
+        .pillar-card h3 {
+            color: var(--gold-light);
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            font-family: 'Cinzel', serif;
+        }
+
+        .pillar-card p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            margin: 0;
+            color: var(--cream);
+        }
+
+        /* --- Tables --- */
+        .table-container {
+            overflow-x: auto;
+            margin: 2rem 0;
+            border-radius: 8px;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .luxury-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--white);
+            font-size: 0.95rem;
+        }
+
+        .luxury-table thead {
+            background: linear-gradient(135deg, var(--emerald-dark) 0%, var(--emerald) 100%);
+            color: var(--gold-light);
+        }
+
+        .luxury-table th {
+            padding: 1.2rem 1rem;
+            text-align: left;
+            font-family: 'Cinzel', serif;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .luxury-table td {
+            padding: 1rem;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+            color: #444;
+            vertical-align: top;
+        }
+
+        .luxury-table tbody tr:hover {
+            background-color: var(--gold-light);
+            transition: background-color 0.3s ease;
+        }
+
+        .luxury-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .table-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: var(--emerald-dark);
+            margin: 2rem 0 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--gold);
+        }
+
+        /* --- Images --- */
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .image-card {
+            background: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+            transition: transform 0.3s ease;
+        }
+
+        .image-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .image-placeholder {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, var(--emerald) 0%, var(--emerald-dark) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold-light);
+            font-size: 3rem;
+        }
+
+        .image-caption {
+            padding: 1rem;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #666;
+            font-style: italic;
+        }
+
+        .featured-image {
+            width: 100%;
+            border-radius: 8px;
+            margin: 2rem 0;
+            box-shadow: var(--shadow-luxury);
+            overflow: hidden;
+        }
+
+        .featured-image-placeholder {
+            width: 100%;
+            height: 400px;
+            background: linear-gradient(135deg, var(--gold) 0%, var(--emerald) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 4rem;
+        }
+
+        /* --- References Section --- */
+        .references-section {
+            background: var(--white);
+            padding: 3rem;
+            border-radius: 8px;
+            margin-top: 3rem;
+            box-shadow: var(--shadow-soft);
+            border-top: 4px solid var(--gold);
+        }
+
+        .references-section h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            color: var(--emerald-dark);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .reference-list {
+            list-style: none;
+            counter-reset: ref-counter;
+        }
+
+        .reference-list li {
+            counter-increment: ref-counter;
+            padding-left: 2.5rem;
+            position: relative;
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #444;
+        }
+
+        .reference-list li::before {
+            content: "[" counter(ref-counter) "]";
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+            font-weight: 600;
+            font-family: 'Cinzel', serif;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background: var(--emerald-dark);
+            color: var(--cream);
+            text-align: center;
+            padding: 3rem 5%;
+            margin-top: 4rem;
+        }
+
+        footer .footer-logo {
+            font-family: 'Cinzel', serif;
+            font-size: 1.5rem;
+            color: var(--gold);
+            margin-bottom: 1rem;
+        }
+
+        footer p {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            margin-bottom: 0.5rem;
+        }
+
+        footer a {
+            color: var(--gold-light);
+            text-decoration: none;
+        }
+
+        /* --- Animation --- */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* --- Responsive --- */
+        @media (max-width: 768px) {
+            .chapter-header h1 { font-size: 2.5rem; }
+            .competency-section { padding: 1.5rem; }
+            .aspect-grid { grid-template-columns: 1fr; }
+            .pillars-diagram { grid-template-columns: 1fr 1fr; }
+            .luxury-table { font-size: 0.85rem; }
+            .luxury-table th, .luxury-table td { padding: 0.8rem 0.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html" class="logo">GURU <span>MADRASAH</span></a>
+        <a href="index.html" class="btn-back">
+            <i class="fas fa-arrow-left"></i> KEMBALI KE BERANDA
+        </a>
+    </nav>
+
+    <!-- Chapter Header -->
+    <header class="chapter-header">
+        <p class="luxury-text" style="color: var(--gold-light); opacity: 0.8;">BAB KEDUA</p>
+        <h1>Kompetensi Guru Madrasah</h1>
+        <p>Empat pilar utama kompetensi yang wajib dikuasai oleh setiap pendidik profesional untuk menciptakan pembelajaran yang berkualitas, bermakna, dan transformatif.</p>
+    </header>
+
+    <!-- Main Content -->
+    <main class="content-container">
+
+        <!-- Featured Image -->
+        <div class="featured-image fade-in">
+            <div class="featured-image-placeholder">
+                <i class="fas fa-graduation-cap"></i>
+            </div>
+        </div>
+        <p style="text-align: center; font-style: italic; color: #666; margin-bottom: 3rem;">Gambar 2.1: Empat Pilar Kompetensi Guru Madrasah Profesional</p>
+
+        <!-- Pengantar Argumentatif -->
+        <div class="competency-section fade-in">
+            <h2><i class="fas fa-quote-left"></i> Mengapa Kompetensi Guru Menjadi Keniscayaan?</h2>
+            
+            <p>Di tengah dinamika pendidikan abad ke-21 yang ditandai dengan disrupsi teknologi, perubahan demografi siswa, dan tuntutan globalisasi, <strong>kompetensi guru bukan lagi pilihan, melainkan fondasi eksistensial</strong> dari seluruh ekosistem pendidikan. Guru madrasah, sebagai pendidik yang mengemban amanah ganda — mencerdaskan akal dan menyucikan jiwa — memerlukan standar kompetensi yang lebih komprehensif dibandingkan guru di lembaga pendidikan umum.</p>
+
+            <p>Undang-Undang Nomor 14 Tahun 2005 tentang Guru dan Dosen, junto Peraturan Pemerintah Nomor 74 Tahun 2008, telah mengamanatkan <strong>empat kompetensi wajib</strong> yang harus dimiliki setiap guru: pedagogis, kepribadian, sosial, dan profesional. Keempat kompetensi ini bukan sekadar persyaratan administratif untuk sertifikasi, melainkan <strong>standar minimum profesionalisme</strong> yang membedakan guru profesional dari sekadar pengajar.</p>
+
+            <div class="quote-box">
+                <p>Kualitas suatu sistem pendidikan tidak dapat melampaui kualitas guru-gurunya. Guru adalah jantung pendidikan; jika jantungnya lemah, seluruh tubuh pendidikan akan mengalami kelumpuhan.</p>
+                <span class="quote-author">— Adaptasi dari Michael Barber, McKinsey & Company</span>
+            </div>
+
+            <div class="stat-grid">
+                <div class="stat-card">
+                    <span class="stat-number">4</span>
+                    <span class="stat-label">Kompetensi Wajib Guru (UU 14/2005)</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">19</span>
+                    <span class="stat-label">Aspek Kompetensi yang Harus Dikuasai</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">30%</span>
+                    <span class="stat-label">Peningkatan Hasil Belajar dengan Guru Kompeten</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">∞</span>
+                    <span class="stat-label">Dampak Keteladanan Guru terhadap Generasi</span>
+                </div>
+            </div>
+
+            <p>Penelitian dari <em>McKinsey & Company</em> (2007) dalam laporannya yang berjudul <em>"How the World's Best-Performing School Systems Come Out on Top"</em> menyimpulkan bahwa <strong>kualitas guru adalah faktor tunggal paling penting</strong> dalam menentukan keberhasilan sistem pendidikan — lebih berpengaruh daripada kurikulum, fasilitas, atau bahkan kebijakan pemerintah. Di madrasah, argumen ini menjadi lebih kuat karena guru tidak hanya mentransfer ilmu, tetapi juga <strong>menanamkan nilai-nilai spiritual dan akhlak</strong> yang akan membekas sepanjang hayat.</p>
+
+            <div class="callout-box">
+                <h4><i class="fas fa-exclamation-circle"></i> Argumen Kritis: Mengapa Madrasah Memerlukan Standar Kompetensi yang Lebih Tinggi?</h4>
+                <ul>
+                    <li><strong>Dual Mission:</strong> Guru madrasah mengemban misi ganda — intelektual (tafaqquh fiddin) dan spiritual (tazkiyatun nafs)</li>
+                    <li><strong>Complex Audience:</strong> Siswa madrasah tumbuh di tengah tarik-menarik antara nilai tradisional dan modernitas digital</li>
+                    <li><strong>Global Challenge:</strong> Madrasah harus membuktikan bahwa pendidikan Islam mampu bersaing di panggung global tanpa kehilangan identitas</li>
+                    <li><strong>Moral Responsibility:</strong> Guru madrasah adalah pewaris para nabi (waratsatul anbiya) yang memikul tanggung jawab moral yang berat</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Four Pillars Visual -->
+        <div class="competency-section fade-in">
+            <h2><i class="fas fa-layer-group"></i> Empat Pilar Kompetensi: Sebuah Kerangka Holistik</h2>
+            <p>Keempat kompetensi guru bukanlah entitas yang berdiri sendiri, melainkan <strong>sistem yang saling menopang</strong>. Ibarat sebuah bangunan, jika satu pilar lemah, keseluruhan struktur akan goyah. Oleh karena itu, pengembangan kompetensi guru madrasah harus dilakukan secara <strong>holistik, simultan, dan berkelanjutan</strong>.</p>
+
+            <div class="pillars-diagram">
+                <div class="pillar-card">
+                    <div class="pillar-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>PEDAGOGIS</h3>
+                    <p>Seni mengelola pembelajaran</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h3>KEPRIBADIAN</h3>
+                    <p>Fondasi karakter guru</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>SOSIAL</h3>
+                    <p>Kemampuan berkolaborasi</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>PROFESIONAL</h3>
+                    <p>Penguasaan keilmuan</p>
+                </div>
+            </div>
+
+            <div class="callout-box">
+                <h4><i class="fas fa-lightbulb"></i> Prinsip Interkonektivitas Kompetensi</h4>
+                <p>Keempat kompetensi ini saling terkait secara <strong>organik</strong>: kompetensi pedagogis tanpa kepribadian yang mantap akan kehilangan wibawa; kompetensi sosial tanpa profesionalisme akan kehilangan substansi; dan kompetensi profesional tanpa pedagogi yang baik akan gagal mentransfer ilmu. <strong>Guru madrasah yang utuh adalah guru yang menguasai keempatnya secara simultan.</strong></p>
+            </div>
+        </div>
+
+        <!-- KOMPETENSI 1: PEDAGOGIS -->
+        <article class="competency-section fade-in">
+            <span class="competency-number">KOMPETENSI 01</span>
+            <h2><i class="fas fa-chalkboard-teacher"></i> Kompetensi Pedagogis</h2>
+            
+            <p>Kompetensi pedagogis adalah <strong>seni dan ilmu mengelola pembelajaran</strong> peserta didik. Ini bukan sekadar kemampuan menyampaikan materi, melainkan kemampuan <strong>merancang, melaksanakan, dan mengevaluasi</strong> seluruh proses pembelajaran secara sistematis untuk mengaktualisasikan potensi peserta didik secara optimal. Dalam konteks madrasah, kompetensi pedagogis memiliki dimensi tambahan: kemampuan <strong>mengintegrasikan nilai-nilai keislaman</strong> ke dalam setiap aspek pembelajaran.</p>
+
+            <div class="quote-box">
+                <p>Pedagogi yang baik bukan tentang seberapa banyak yang diajarkan guru, melainkan seberapa dalam yang dipahami siswa. Guru pedagogis yang hebat adalah arsitek pengalaman belajar, bukan sekadar penyampai informasi.</p>
+                <span class="quote-author">— Parker J. Palmer, dalam "The Courage to Teach"</span>
+            </div>
+
+            <h3 class="table-title">7 Aspek Kompetensi Pedagogik</h3>
+            <div class="table-container">
+                <table class="luxury-table">
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Aspek Kompetensi</th>
+                            <th>Deskripsi Detail</th>
+                            <th>Implementasi Praktis</th>
+                            <th>Indikator Keberhasilan</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td><strong>Memahami Karakteristik Peserta Didik</strong></td>
+                            <td>Memahami aspek fisik, moral, sosial, kultural, emosional, dan intelektual peserta didik secara holistik</td>
+                            <td>Melakukan asesmen diagnostik, mengenali gaya belajar (visual, auditori, kinestetik), memahami latar belakang keluarga dan budaya siswa</td>
+                            <td>Guru mampu menyusun pembelajaran yang diferensiasi sesuai kebutuhan siswa</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td><strong>Menguasai Teori Belajar dan Prinsip Pembelajaran</strong></td>
+                            <td>Memahami berbagai teori belajar (behavioristik, kognitivistik, konstruktivistik, humanistik) dan prinsip pembelajaran yang mendidik</td>
+                            <td>Menerapkan teori belajar yang sesuai dengan materi, merancang pembelajaran aktif-kreatif-menyenangkan (PAKEM), menggunakan pendekatan saintifik</td>
+                            <td>Siswa mengalami pembelajaran yang bermakna dan menyenangkan</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td><strong>Mengembangkan Kurikulum</strong></td>
+                            <td>Mengembangkan kurikulum yang terkait dengan mata pelajaran yang diampu sesuai standar nasional dan konteks madrasah</td>
+                            <td>Menyusun silabus, RPP/Modul Ajar, bahan ajar, dan instrumen penilaian yang sesuai dengan Kurikulum Merdeka atau K-13</td>
+                            <td>Dokumen kurikulum yang disusun sistematis dan implementatif</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td><strong>Menyelenggarakan Pembelajaran yang Mendidik</strong></td>
+                            <td>Menyelenggarakan pembelajaran yang mendidik, interaktif, holistik, dan memotivasi siswa untuk berpartisipasi aktif</td>
+                            <td>Menggunakan metode variatif (diskusi, proyek, problem-based learning), media pembelajaran menarik, dan strategi pembelajaran aktif</td>
+                            <td>Kelas hidup, siswa aktif, dan tujuan pembelajaran tercapai</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td><strong>Memfasilitasi Pengembangan Potensi Peserta Didik</strong></td>
+                            <td>Memfasilitasi pengembangan potensi peserta didik untuk mengaktualisasikan berbagai potensi yang dimilikinya</td>
+                            <td>Menyediakan kegiatan pengayaan dan remedial, membimbing ekstrakurikuler, memfasilitasi bakat dan minat siswa</td>
+                            <td>Siswa berkembang sesuai potensi unik masing-masing</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td><strong>Berkomunikasi Efektif, Empatis, dan Santun</strong></td>
+                            <td>Berkomunikasi secara efektif, empatik, dan santun dengan peserta didik dalam bahasa yang khas dan mendidik</td>
+                            <td>Mendengarkan aktif, memberikan umpan balik konstruktif, menggunakan bahasa yang memotivasi, membangun hubungan positif</td>
+                            <td>Terjalin komunikasi dua arah yang sehat antara guru dan siswa</td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td><strong>Menyelenggarakan Penilaian dan Evaluasi</strong></td>
+                            <td>Menyelenggarakan penilaian dan evaluasi untuk proses dan hasil belajar dengan berbagai teknik dan instrumen</td>
+                            <td>Menyusun instrumen penilaian (formatif, sumatif, autentik), menganalisis hasil evaluasi, melakukan refleksi dan perbaikan berkelanjutan</td>
+                            <td>Penilaian akurat, umpan balik konstruktif, perbaikan berkelanjutan</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="image-gallery">
+                <div class="image-card">
+                    <div class="image-placeholder">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="image-caption">Gambar 2.2: Memahami karakteristik dan gaya belajar peserta didik</div>
+                </div>
+                <div class="image-card">
+                    <div class="image-placeholder">
+                        <i class="fas fa-book-reader"></i>
+                    </div>
+                    <div class="image-caption">Gambar 2.3: Pembelajaran aktif dan interaktif</div>
+                </div>
+                <div class="image-card">
+                    <div class="image-placeholder">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="image-caption">Gambar 2.4: Evaluasi dan penilaian pembelajaran</div>
+                </div>
+            </div>
+
+            <div class="callout-box">
+                <h4><i class="fas fa-mosque"></i> Dimensi Islami Kompetensi Pedagogis di Madrasah</h4>
+                <ul>
+                    <li><strong>Integrasi Nilai:</strong> Setiap materi pembelajaran disisipi nilai-nilai keislaman yang relevan</li>
+                    <li><strong>Pendekatan Tarbawi:</strong> Pembelajaran tidak hanya kognitif, tetapi juga menyentuh aspek ruhani</li>
+                    <li><strong>Teladan Nabawi:</strong> Metode pembelajaran meneladani cara Rasulullah SAW mengajar sahabat</li>
+                    <li><strong>Orientasi Akhirat:</strong> Pembelajaran diarahkan untuk kebahagiaan dunia dan akhirat</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- KOMPETENSI 2: KEPRIBADIAN -->
+        <article class="competency-section fade-in">
+            <span class="competency-number">KOMPETENSI 02</span>
+            <h2><i class="fas fa-user-shield"></i> Kompetensi Kepribadian</h2>
+            
+            <p>Kompetensi kepribadian adalah <strong>fondasi eksistensial</strong> dari seluruh kompetensi guru. Jika kompetensi pedagogis adalah "seni mengajar", maka kompetensi kepribadian adalah <strong>"ruh" yang menghidupkan seni tersebut</strong>. Dalam tradisi Islam, guru bukan sekadar transferor of knowledge, melainkan <strong>murabbi</strong> — pendidik yang membentuk jiwa. Oleh karena itu, kepribadian guru menjadi kurikulum tersembunyi (hidden curriculum) yang paling berpengaruh terhadap pembentukan karakter siswa.</p>
+
+            <div class="quote-box">
+                <p>Guru yang sejati tidak hanya mengajar dengan lisan, tetapi juga dengan keberadaan dirinya. Kepribadian guru adalah buku terbuka yang dibaca oleh siswa setiap hari — lebih keras daripada kata-kata yang diucapkannya.</p>
+                <span class="quote-author">— Imam Al-Ghazali, dalam "Ihya Ulumuddin"</span>
+            </div>
+
+            <h3 class="table-title">4 Dimensi Kompetensi Kepribadian</h3>
+            <div class="table-container">
+                <table class="luxury-table">
+                    <thead>
+                        <tr>
+                            <th>Dimensi</th>
+                            <th>Indikator Utama</th>
+                            <th>Deskripsi</th>
+                            <th>Contoh Perilaku</th>
+                            <th>Dampak pada Siswa</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="3"><strong>1. Bertindak Sesuai Norma</strong></td>
+                            <td>Taat Beragama</td>
+                            <td>Melaksanakan ajaran agama dengan konsisten dan kaffah</td>
+                            <td>Menjalankan ibadah tepat waktu, mengajarkan nilai-nilai keagamaan dengan teladan</td>
+                            <td>Siswa meneladani kesalehan ritual dan spiritual guru</td>
+                        </tr>
+                        <tr>
+                            <td>Patuh Hukum</td>
+                            <td>Mematuhi peraturan perundang-undangan dan kode etik profesi</td>
+                            <td>Mentaati peraturan sekolah, negara, dan organisasi profesi</td>
+                            <td>Siswa belajar disiplin dan menghormati aturan</td>
+                        </tr>
+                        <tr>
+                            <td>Menghargai Keberagaman</td>
+                            <td>Menghormati perbedaan suku, agama, ras, budaya, dan latar belakang</td>
+                            <td>Bersikap inklusif, tidak diskriminatif, menghargai perbedaan pendapat</td>
+                            <td>Siswa tumbuh dengan sikap toleran dan moderat</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="3"><strong>2. Pribadi Jujur dan Berakhlak Mulia</strong></td>
+                            <td>Integritas Tinggi</td>
+                            <td>Konsistensi antara perkataan dan perbuatan (siddiq)</td>
+                            <td>Jujur dalam penilaian, tidak menyalahgunakan wewenang, transparan</td>
+                            <td>Siswa belajar kejujuran dan integritas moral</td>
+                        </tr>
+                        <tr>
+                            <td>Menjadi Role Model</td>
+                            <td>Menjadi teladan bagi peserta didik dalam segala aspek</td>
+                            <td>Menunjukkan perilaku yang baik, santun, dan patut ditiru</td>
+                            <td>Siswa memiliki figur identifikasi yang positif</td>
+                        </tr>
+                        <tr>
+                            <td>Disiplin Tinggi</td>
+                            <td>Konsisten dalam menerapkan aturan dan nilai</td>
+                            <td>Datang tepat waktu, menyelesaikan tugas dengan baik, menepati janji</td>
+                            <td>Siswa belajar tanggung jawab dan konsistensi</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="3"><strong>3. Pribadi Mantap, Stabil, Dewasa, dan Arif</strong></td>
+                            <td>Kematangan Emosi</td>
+                            <td>Mampu mengendalikan emosi dalam situasi sulit (hilm)</td>
+                            <td>Tetap tenang menghadapi masalah, tidak mudah marah, sabar menghadapi siswa</td>
+                            <td>Siswa belajar regulasi emosi dan kesabaran</td>
+                        </tr>
+                        <tr>
+                            <td>Kemandirian Bertindak</td>
+                            <td>Mampu mengambil keputusan secara mandiri dan bertanggung jawab</td>
+                            <td>Bertanggung jawab atas keputusan yang diambil, tidak mudah terpengaruh</td>
+                            <td>Siswa belajar kemandirian dan keberanian</td>
+                        </tr>
+                        <tr>
+                            <td>Kearifan Lokal dan Sosial</td>
+                            <td>Memahami dan menghargai kearifan lokal serta norma sosial</td>
+                            <td>Mengintegrasikan nilai lokal dalam pembelajaran, menghormati adat istiadat</td>
+                            <td>Siswa bangga pada identitas budaya dan lokalnya</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="3"><strong>4. Etos Kerja dan Rasa Bangga</strong></td>
+                            <td>Etos Kerja Tinggi</td>
+                            <td>Bekerja keras, profesional, dan berorientasi pada kualitas (itqan)</td>
+                            <td>Selalu berusaha memberikan yang terbaik, tidak setengah-setengah</td>
+                            <td>Siswa belajar etos kerja dan profesionalisme</td>
+                        </tr>
+                        <tr>
+                            <td>Rasa Bangga</td>
+                            <td>Bangga menjadi guru dan mencintai profesi keguruan</td>
+                            <td>Menunjukkan antusiasme dalam mengajar, tidak mengeluh tentang profesi</td>
+                            <td>Siswa termotivasi dan menghormati profesi guru</td>
+                        </tr>
+                        <tr>
+                            <td>Komitmen Mutu</td>
+                            <td>Berorientasi pada kualitas dan perbaikan berkelanjutan</td>
+                            <td>Terus meningkatkan kualitas pembelajaran, tidak cepat puas</td>
+                            <td>Siswa belajar追求卓越 (excellence) dan growth mindset</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="aspect-grid">
+                <div class="aspect-card">
+                    <h3><i class="fas fa-mosque"></i> Keteladanan Spiritual</h3>
+                    <p>Guru madrasah harus menjadi teladan dalam aspek spiritual, menunjukkan ketakwaan dan akhlak mulia dalam setiap tindakan.</p>
+                    <ul>
+                        <li>Menjadi imam shalat berjamaah</li>
+                        <li>Membiasakan dzikir dan doa di kelas</li>
+                        <li>Meneladani akhlak Rasulullah SAW</li>
+                        <li>Menanamkan nilai-nilai tauhid</li>
+                    </ul>
+                </div>
+                <div class="aspect-card">
+                    <h3><i class="fas fa-balance-scale"></i> Integritas Moral</h3>
+                    <p>Konsistensi antara nilai yang diajarkan dengan perilaku sehari-hari, menjunjung tinggi kejujuran dan keadilan.</p>
+                    <ul>
+                        <li>Jujur dalam penilaian dan laporan</li>
+                        <li>Tidak melakukan plagiarisme</li>
+                        <li>Adil dalam memperlakukan siswa</li>
+                        <li>Transparan dalam pengambilan keputusan</li>
+                    </ul>
+                </div>
+                <div class="aspect-card">
+                    <h3><i class="fas fa-heart"></i> Kematangan Emosional</h3>
+                    <p>Kemampuan mengelola emosi dengan bijak, bersabar dalam menghadapi tantangan, dan menunjukkan empati kepada peserta didik.</p>
+                    <ul>
+                        <li>Tetap tenang saat siswa bermasalah</li>
+                        <li>Tidak reaktif terhadap provokasi</li>
+                        <li>Empati terhadap kesulitan siswa</li>
+                        <li>Membangun hubungan yang hangat</li>
+                    </ul>
+                </div>
+                <div class="aspect-card">
+                    <h3><i class="fas fa-fire"></i> Etos Kerja Islami</h3>
+                    <p>Bekerja dengan semangat itqan (kesempurnaan) dan ihsan (keunggulan), menjadikan pekerjaan sebagai ibadah.</p>
+                    <ul>
+                        <li>Menyiapkan pembelajaran dengan matang</li>
+                        <li>Tidak menunda-nunda pekerjaan</li>
+                        <li>Terus belajar dan berkembang</li>
+                        <li>Berkarya untuk manfaat umat</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="callout-box">
+                <h4><i class="fas fa-exclamation-triangle"></i> Peringatan Kritis: Bahaya Dissonansi Kepribadian</h4>
+                <p>Ketika <strong>perkataan guru bertentangan dengan perbuatannya</strong>, terjadi dissonansi yang merusak kepercayaan siswa. Siswa madrasah sangat peka terhadap kemunafikan — mereka tidak hanya mendengarkan apa yang guru katakan tentang agama, tetapi juga mengamati bagaimana guru mempraktikkannya. <strong>Kepribadian guru adalah dakwah yang paling efektif.</strong></p>
+            </div>
+        </article>
+
+        <!-- KOMPETENSI 3: SOSIAL -->
+        <article class="competency-section fade-in">
+            <span class="competency-number">KOMPETENSI 03</span>
+            <h2><i class="fas fa-users"></i> Kompetensi Sosial</h2>
+            
+            <p>Kompetensi sosial adalah kemampuan guru untuk <strong>berkomunikasi dan bergaul secara efektif</strong> dengan berbagai pemangku kepentingan: peserta didik, sesama pendidik, tenaga kependidikan, orang tua/wali peserta didik, dan masyarakat sekitar. Dalam perspektif Islam, kompetensi sosial berkaitan erat dengan konsep <strong>ukhuwah</strong> (persaudaraan) dan <strong>ta'awun</strong> (tolong-menolong) — nilai-nilai yang menjadi fondasi masyarakat madani.</p>
+
+            <p>Guru madrasah yang kompeten secara sosial bukan hanya komunikator yang handal, tetapi juga <strong>jembatan antara madrasah dan masyarakat</strong>. Ia mampu membangun sinergi dengan orang tua, berkolaborasi dengan rekan sejawat, dan menjadi agen perubahan di tengah komunitasnya.</p>
+
+            <div class="quote-box">
+                <p>Pendidikan bukan aktivitas soliter yang dilakukan di ruang tertutup. Ia adalah usaha kolektif yang memerlukan kolaborasi antara guru, orang tua, masyarakat, dan seluruh pemangku kepentingan. Guru yang terisolasi adalah guru yang stagnan.</p>
+                <span class="quote-author">— Andy Hargreaves, dalam "Professional Capital"</span>
+            </div>
+
+            <h3 class="table-title">4 Aspek Utama Kompetensi Sosial</h3>
+            <div class="table-container">
+                <table class="luxury-table">
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Aspek Kompetensi</th>
+                            <th>Deskripsi</th>
+                            <th>Implementasi</th>
+                            <th>Stakeholder</th>
+                            <th>Indikator Keberhasilan</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td><strong>Bersikap Inklusif dan Objektif</strong></td>
+                            <td>Tidak diskriminatif terhadap jenis kelamin, agama, etnis, status sosial ekonomi, atau latar belakang lainnya</td>
+                            <td>Memperlakukan semua siswa dengan adil, tidak memihak, memberikan kesempatan yang sama</td>
+                            <td>Peserta didik, masyarakat</td>
+                            <td>Semua siswa merasa dihargai dan diperlakukan adil</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td><strong>Berkomunikasi Efektif dan Empatis</strong></td>
+                            <td>Menyampaikan informasi dengan jelas, mendengarkan aktif, dan memahami perasaan orang lain</td>
+                            <td>Mendengarkan dengan penuh perhatian, memberikan respons yang tepat, menggunakan bahasa yang santun</td>
+                            <td>Semua pihak</td>
+                            <td>Terjalin komunikasi yang konstruktif dan saling menghargai</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td><strong>Beradaptasi di Tempat Bertugas</strong></td>
+                            <td>Mampu menyesuaikan diri dengan lingkungan masyarakat sekitar dan budaya lokal</td>
+                            <td>Memahami budaya lokal, berpartisipasi dalam kegiatan masyarakat, menghormati adat istiadat</td>
+                            <td>Masyarakat sekitar</td>
+                            <td>Guru diterima dan dihargai oleh masyarakat</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td><strong>Membangun Kolaborasi dan Sinergi</strong></td>
+                            <td>Bekerja sama dengan berbagai pihak untuk meningkatkan kualitas pendidikan</td>
+                            <td>Mengikuti rapat, aktif dalam organisasi profesi, membangun kemitraan dengan lembaga lain</td>
+                            <td>Sesama guru, tenaga kependidikan</td>
+                            <td>Terbentuknya kolaborasi yang produktif dan berkelanjutan</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="aspect-grid">
+                <div class="aspect-card">
+                    <h3><i class="fas fa-handshake"></i> Kolaborasi dengan Rekan Sejawat</h3>
+                    <p>Membangun komunitas profesional yang saling mendukung dan belajar bersama.</p>
+                    <ul>
+                        <li>Berbagi praktik baik pembelajaran</li>
+                        <li>Melakukan peer observation dan umpan balik</li>
+                        <li>Menyusun program bersama (team teaching)</li>
+                        <li>Mengikuti komunitas praktisi (MGMP/KKG)</li>
+                        <li>Berkolaborasi dalam penelitian tindakan kelas</li>
+                    </ul>
+                </div>
+                <div class="aspect-card">
+                    <h3><i class="fas fa-comments"></i> Komunikasi dengan Orang Tua</h3>
+                    <p>Membangun kemitraan dengan orang tua untuk mendukung perkembangan siswa.</p>
+                    <ul>
+                        <li>Memberikan laporan perkembangan siswa secara berkala</li>
+                        <li>Mengadakan pertemuan rutin (parenting class)</li>
+                        <li>Meresepon keluhan dengan profesional dan empatik</li>
+                        <li>Melibatkan orang tua dalam program sekolah</li>
+                        <li>Menjaga kerahasiaan informasi siswa</li>
+                    </ul>
+                </div>
+                <div class="aspect-card">
+                    <h3><i class="fas fa-globe"></i> Keterlibatan Masyarakat</h3>
+                    <p>Menjadi bagian aktif dari komunitas dan memberikan kontribusi positif.</p>
+                    <ul>
+                        <li>Berpartisipasi dalam kegiatan sosial masyarakat</li>
+                        <li>Menjadi narasumber di pengajian atau forum masyarakat</li>
+                        <li>Menjalin kemitraan dengan lembaga lokal (masjid, pesantren, ormas)</li>
+                        <li>Mendukung program pengembangan masyarakat</li>
+                        <li>Menjadi teladan di tengah masyarakat</li>
+                    </ul>
+                </div>
+                <div class="aspect-card">
+                    <h3><i class="fas fa-network-wired"></i> Jejaring Profesional</h3>
+                    <p>Membangun jejaring dengan berbagai pihak untuk pengembangan profesi.</p>
+                    <ul>
+                        <li>Aktif di organisasi profesi (PGRI, IPGI, dll)</li>
+                        <li>Mengikuti konferensi dan seminar nasional/internasional</li>
+                        <li>Terlibat dalam komunitas daring guru</li>
+                        <li>Berkolaborasi dengan universitas dan lembaga riset</li>
+                        <li>Membangun kemitraan dengan madrasah lain</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="image-gallery">
+                <div class="image-card">
+                    <div class="image-placeholder">
+                        <i class="fas fa-people-arrows"></i>
+                    </div>
+                    <div class="image-caption">Gambar 2.5: Komunikasi efektif dengan peserta didik</div>
+                </div>
+                <div class="image-card">
+                    <div class="image-placeholder">
+                        <i class="fas fa-users-cog"></i>
+                    </div>
+                    <div class="image-caption">Gambar 2.6: Kolaborasi dengan sesama pendidik</div>
+                </div>
+                <div class="image-card">
+                    <div class="image-placeholder">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <div class="image-caption">Gambar 2.7: Keterlibatan dengan masyarakat</div>
+                </div>
+            </div>
+
+            <div class="callout-box">
+                <h4><i class="fas fa-mosque"></i> Dimensi Ukhuwah dalam Kompetensi Sosial Guru Madrasah</h4>
+                <ul>
+                    <li><strong>Ukhuwah Islamiyah:</strong> Persaudaraan sesama muslim yang didasarkan pada akidah</li>
+                    <li><strong>Ukhuwah Wathaniyah:</strong> Persaudaraan sebangsa dalam kerangka NKRI</li>
+                    <li><strong>Ukhuwah Basyariyah:</strong> Persaudaraan sesama manusia sebagai ciptaan Allah</li>
+                    <li>Guru madrasah harus mampu menyeimbangkan ketiga dimensi ukhuwah ini dalam interaksi sosialnya</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- KOMPETENSI 4: PROFESIONAL -->
+        <article class="competency-section fade-in">
+            <span class="competency-number">KOMPETENSI 04</span>
+            <h2><i class="fas fa-award"></i> Kompetensi Profesional</h2>
+            
+            <p>Kompetensi profesional adalah <strong>penguasaan materi pembelajaran secara luas dan mendalam</strong> yang memungkinkan guru membimbing peserta didik memperoleh standar kompetensi yang ditetapkan. Dalam tradisi Islam, ini berkaitan dengan konsep <strong>itqan</strong> (kesempurnaan) dan <strong>ilmu yang bermanfaat</strong> — guru tidak hanya mengajar, tetapi menguasai ilmu yang diajarkannya secara mendalam.</p>
+
+            <p>Argumen fundamental di balik kompetensi profesional adalah bahwa <strong>guru tidak dapat memberikan apa yang tidak dimilikinya</strong>. Guru yang dangkal secara keilmuan akan menghasilkan siswa yang dangkal pula. Oleh karena itu, penguasaan substansi keilmuan bukan pilihan, melainkan <strong>prasyarat mutlak</strong> bagi guru profesional.</p>
+
+            <div class="quote-box">
+                <p>Ilmu tanpa kedalaman adalah seperti laut tanpa dasar — berbahaya bagi siapa pun yang berenang di permukaannya. Guru yang profesional adalah guru yang menyelami samudra keilmuan hingga ke dasar-dasarnya, kemudian membawa mutiara pengetahuan kepada siswanya.</p>
+                <span class="quote-author">— Adaptasi dari Imam Al-Zarnuji, dalam "Ta'lim al-Muta'allim"</span>
+            </div>
+
+            <h3 class="table-title">4 Ciri Guru Berkompetensi Profesional</h3>
+            <div class="table-container">
+                <table class="luxury-table">
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Ciri Kompetensi</th>
+                            <th>Deskripsi Detail</th>
+                            <th>Indikator Pencapaian</th>
+                            <th>Strategi Pengembangan</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td><strong>Menguasai Substansi Keilmuan Materi</strong></td>
+                            <td>Memahami konsep, struktur, dan pola pikir keilmuan yang mendukung mata pelajaran yang diampu, termasuk sejarah perkembangan dan isu terkini</td>
+                            <td>
+                                <ul style="list-style: none; padding: 0; margin: 0;">
+                                    <li>• Menguasai materi ajar secara mendalam (bukan sekadar permukaan)</li>
+                                    <li>• Memahami konsep dasar, menengah, dan lanjutan</li>
+                                    <li>• Mengetahui perkembangan terbaru dalam bidang ilmu</li>
+                                    <li>• Memahami hubungan antar konsep dalam dan lintas disiplin</li>
+                                </ul>
+                            </td>
+                            <td>
+                                <ul style="list-style: none; padding: 0; margin: 0;">
+                                    <li>• Studi lanjut (S2/S3) sesuai bidang keilmuan</li>
+                                    <li>• Mengikuti seminar, workshop, dan konferensi</li>
+                                    <li>• Membaca literatur terkini secara rutin</li>
+                                    <li>• Bergabung dengan komunitas ilmiah</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td><strong>Mahir Mengorganisasikan Konten Kurikulum</strong></td>
+                            <td>Mampu menyusun dan mengorganisasi materi pembelajaran secara sistematis, logis, dan sesuai dengan perkembangan kognitif siswa</td>
+                            <td>
+                                <ul style="list-style: none; padding: 0; margin: 0;">
+                                    <li>• Menyusun peta konsep dan alur materi yang sistematis</li>
+                                    <li>• Mengurutkan materi dari sederhana ke kompleks (scaffolding)</li>
+                                    <li>• Mengintegrasikan materi antar mata pelajaran (tematik)</li>
+                                    <li>• Mengontekstualisasikan materi dengan kehidupan nyata</li>
+                                </ul>
+                            </td>
+                            <td>
+                                <ul style="list-style: none; padding: 0; margin: 0;">
+                                    <li>• Pelatihan kurikulum dan penyusunan silabus</li>
+                                    <li>• Kolaborasi dengan guru lain (team curriculum)</li>
+                                    <li>• Analisis kurikulum nasional dan internasional</li>
+                                    <li>• Studi komparasi kurikulum antar negara</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td><strong>Mampu Mengembangkan Materi Secara Kreatif</strong></td>
+                            <td>Mampu mengadaptasi, memodifikasi, dan mengembangkan materi ajar sesuai dengan kebutuhan peserta didik dan konteks lokal</td>
+                            <td>
+                                <ul style="list-style: none; padding: 0; margin: 0;">
+                                    <li>• Membuat bahan ajar inovatif (modul, LKS, handout)</li>
+                                    <li>• Mengembangkan media pembelajaran kreatif</li>
+                                    <li>• Menyusun soal-soal berkualitas tinggi (HOTS)</li>
+                                    <li>• Mengadaptasi materi dari berbagai sumber (buku, jurnal, internet)</li>
+                                </ul>
+                            </td>
+                            <td>
+                                <ul style="list-style: none; padding: 0; margin: 0;">
+                                    <li>• Pelatihan pengembangan bahan ajar</li>
+                                    <li>• Penelitian tindakan kelas (PTK)</li>
+                                    <li>• Berbagi praktik baik dengan rekan sejawat</li>
+                                    <li>• Menulis artikel atau buku ajar</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td><strong>Melakukan Refleksi Berkelanjutan</strong></td>
+                            <td>Mampu melakukan refleksi terhadap kinerja sendiri dan mengembangkan diri secara berkelanjutan sebagai pembelajar sepanjang hayat</td>
+                            <td>
+                                <ul style="list-style: none; padding: 0; margin: 0;">
+                                    <li>• Melakukan self-assessment secara rutin</li>
+                                    <li>• Menyusun rencana pengembangan diri (RPD)</li>
+                                    <li>• Mengikuti pelatihan berkelanjutan (PKB)</li>
+                                    <li>• Mendokumentasikan pembelajaran dan refleksi</li>
+                                </ul>
+                            </td>
+                            <td>
+                                <ul style="list-style: none; padding: 0; margin: 0;">
+                                    <li>• Jurnal reflektif harian/mingguan</li>
+                                    <li>• Peer coaching dan mentoring</li>
+                                    <li>• Komunitas belajar guru (lesson study)</li>
+                                    <li>• Portofolio pengembangan profesi</li>
+                                </ul>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="aspect-grid">
+                <div class="aspect-card">
+                    <h3><i class="fas fa-microscope"></i> Penguasaan Keilmuan</h3>
+                    <p>Memahami secara mendalam konsep, teori, dan prinsip keilmuan yang menjadi dasar mata pelajaran yang diampu.</p>
+                    <ul>
+                        <li>Konsep dasar dan lanjutan</li>
+                        <li>Struktur dan filsafat keilmuan</li>
+                        <li>Perkembangan terkini (state of the art)</li>
+                        <li>Hubungan antar disiplin ilmu</li>
+                    </ul>
+                </div>
+                <div class="aspect-card">
+                    <h3><i class="fas fa-sitemap"></i> Organisasi Konten</h3>
+                    <p>Kemampuan menyusun dan mengorganisasi materi pembelajaran secara sistematis dan logis.</p>
+                    <ul>
+                        <li>Peta konsep dan mind mapping</li>
+                        <li>Alur pembelajaran yang sistematis</li>
+                        <li>Integrasi antar materi</li>
+                        <li>Kontekstualisasi dengan kehidupan</li>
+                    </ul>
+                </div>
+                <div class="aspect-card">
+                    <h3><i class="fas fa-lightbulb"></i> Kreativitas Pengembangan</h3>
+                    <p>Kemampuan mengadaptasi dan mengembangkan materi ajar sesuai kebutuhan peserta didik.</p>
+                    <ul>
+                        <li>Bahan ajar inovatif</li>
+                        <li>Media pembelajaran kreatif</li>
+                        <li>Soal-soal HOTS</li>
+                        <li>Adaptasi dari berbagai sumber</li>
+                    </ul>
+                </div>
+                <div class="aspect-card">
+                    <h3><i class="fas fa-sync-alt"></i> Refleksi Berkelanjutan</h3>
+                    <p>Kemampuan melakukan refleksi dan pengembangan diri secara terus-menerus.</p>
+                    <ul>
+                        <li>Self-assessment rutin</li>
+                        <li>Rencana pengembangan diri</li>
+                        <li>Pembelajar sepanjang hayat</li>
+                        <li>Jurnal reflektif</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="callout-box">
+                <h4><i class="fas fa-book-quran"></i> Dimensi Keilmuan Islami di Madrasah</h4>
+                <ul>
+                    <li><strong>Integrasi Ilmu Naqli dan Aqli:</strong> Guru madrasah menguasai ilmu agama (naqli) dan ilmu umum (aqli) secara seimbang</li>
+                    <li><strong>Tafaqquh fiddin:</strong> Kedalaman pemahaman agama sebagai fondasi pembelajaran</li>
+                    <li><strong>Wasathiyyah:</strong> Pemahaman keagamaan yang moderat, tidak ekstrem kiri maupun kanan</li>
+                    <li><strong>Maqashid Syariah:</strong> Memahami tujuan-tujuan syariat dalam setiap pembelajaran</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- Summary Table -->
+        <div class="competency-section fade-in">
+            <h2><i class="fas fa-layer-group"></i> Sintesis: Peta Komprehensif Empat Kompetensi</h2>
+            <p>Untuk memberikan gambaran holistik tentang keempat kompetensi guru, berikut adalah tabel sintesis yang merangkum esensi, fokus, dan interkonektivitas antar kompetensi:</p>
+            
+            <div class="table-container">
+                <table class="luxury-table">
+                    <thead>
+                        <tr>
+                            <th>Kompetensi</th>
+                            <th>Fokus Utama</th>
+                            <th>Jumlah Aspek</th>
+                            <th>Kata Kunci</th>
+                            <th>Hubungan dengan Kompetensi Lain</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Pedagogis</strong></td>
+                            <td>Kemampuan mengelola pembelajaran</td>
+                            <td>7 aspek</td>
+                            <td>Pemahaman, Perancangan, Pelaksanaan, Evaluasi</td>
+                            <td>Memerlukan kepribadian mantap, konten yang kuat, dan komunikasi sosial yang baik</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Kepribadian</strong></td>
+                            <td>Karakter dan akhlak guru</td>
+                            <td>4 dimensi (12 indikator)</td>
+                            <td>Teladan, Jujur, Dewasa, Profesional</td>
+                            <td>Menjadi fondasi bagi ketiga kompetensi lainnya; ruh yang menghidupkan</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Sosial</strong></td>
+                            <td>Kemampuan berkomunikasi dan bergaul</td>
+                            <td>4 aspek</td>
+                            <td>Inklusif, Empatik, Adaptif, Kolaboratif</td>
+                            <td>Memperluas dampak pedagogi ke masyarakat; membangun ekosistem pendukung</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Profesional</strong></td>
+                            <td>Penguasaan materi keilmuan</td>
+                            <td>4 ciri</td>
+                            <td>Mendalam, Sistematis, Kreatif, Reflektif</td>
+                            <td>Memberikan kedalaman substansi pada pedagogi dan kepribadian</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="callout-box">
+                <h4><i class="fas fa-star"></i> Tesis Sentral Bab Ini</h4>
+                <p><strong>"Guru madrasah profesional adalah guru yang menguasai keempat kompetensi secara simultan dan terintegrasi. Tidak ada satu kompetensi pun yang dapat berdiri sendiri — seperti empat kaki sebuah meja, jika satu lemah, keseluruhan akan goyah. Oleh karena itu, pengembangan guru harus dilakukan secara holistik, bukan parsial."</strong></p>
+            </div>
+        </div>
+
+        <!-- References Section -->
+        <section class="references-section fade-in">
+            <h2><i class="fas fa-book"></i> Daftar Referensi</h2>
+            <ol class="reference-list">
+                <li>Undang-Undang Republik Indonesia Nomor 14 Tahun 2005 tentang Guru dan Dosen. Lembaran Negara RI Tahun 2005, Nomor 157. Jakarta: Sekretariat Negara.</li>
+                <li>Peraturan Pemerintah Republik Indonesia Nomor 74 Tahun 2008 tentang Guru. Lembaran Negara RI Tahun 2008, Nomor 194. Jakarta: Sekretariat Negara.</li>
+                <li>Peraturan Menteri Pendidikan Nasional Nomor 16 Tahun 2007 tentang Standar Kualifikasi Akademik dan Kompetensi Guru. Jakarta: Departemen Pendidikan Nasional.</li>
+                <li>Mulyasa, E. (2013). <em>Standar Kompetensi dan Sertifikasi Guru</em>. Bandung: PT Remaja Rosdakarya.</li>
+                <li>Uno, Hamzah B. (2010). <em>Profesi Kependidikan: Problema, Solusi, dan Reformasi Pendidikan di Indonesia</em>. Jakarta: Bumi Aksara.</li>
+                <li>Sagala, Syaiful. (2011). <em>Kemampuan Profesional Guru dan Tenaga Kependidikan</em>. Bandung: Alfabeta.</li>
+                <li>Majid, Abdul. (2014). <em>Perencanaan Pembelajaran: Mengembangkan Standar Kompetensi Guru</em>. Bandung: PT Remaja Rosdakarya.</li>
+                <li>Suprihatiningrum, Jamil. (2013). <em>Strategi Pembelajaran: Teori & Implementasi</em>. Yogyakarta: Ar-Ruzz Media.</li>
+                <li>Usman, Jasmadi. (2011). <em>Standar Kompetensi Guru: Pedoman bagi Guru dalam Meningkatkan Kompetensi dan Kinerjanya</em>. Yogyakarta: DIVA Press.</li>
+                <li>Dirjen Pendis Kemenag RI. (2019). <em>Pedoman Pengembangan Kompetensi Guru Madrasah</em>. Jakarta: Direktorat Jenderal Pendidikan Islam.</li>
+                <li>Muhaimin. (2020). <em>Guru Profesional: Teori dan Praktik</em>. Yogyakarta: LKiS Pelangi Aksara.</li>
+                <li>Sanjaya, Wina. (2012). <em>Perencanaan dan Desain Sistem Pembelajaran</em>. Jakarta: Kencana Prenada Media Group.</li>
+                <li>Hamalik, Oemar. (2011). <em>Pendidikan Guru Berdasarkan Pendekatan Kompetensi</em>. Jakarta: Bumi Aksara.</li>
+                <li>Suyanto & Djihad Hisyam. (2010). <em>Reformasi Pendidikan Mengantar Indonesia ke Masa Depan</em>. Yogyakarta: UNY Press.</li>
+                <li>Kementerian Agama RI. (2021). <em>Modul Pelatihan Kompetensi Guru Madrasah</em>. Jakarta: Direktorat KSKK Madrasah.</li>
+                <li>Barber, M., & Mourshed, M. (2007). <em>How the World's Best-Performing School Systems Come Out on Top</em>. McKinsey & Company.</li>
+                <li>Palmer, P. J. (2017). <em>The Courage to Teach: Exploring the Inner Landscape of a Teacher's Life</em> (20th Anniversary Ed.). San Francisco: Jossey-Bass.</li>
+                <li>Hargreaves, A., & Fullan, M. (2020). <em>Professional Capital after the Pandemic</em>. Journal of Professional Capital and Community, 5(3/4), 321-336.</li>
+                <li>Al-Ghazali. (2005). <em>Ihya Ulumuddin</em> (Terjemahan). Jakarta: Republika. (Karya asli diterbitkan abad ke-11).</li>
+                <li>Al-Zarnuji. (2015). <em>Ta'lim al-Muta'allim Tariq al-Ta'allum</em> (Terjemahan). Jakarta: Pustaka Azzam. (Karya asli diterbitkan abad ke-13).</li>
+            </ol>
+        </section>
+
+        <!-- Navigation to Next Chapter -->
+        <div style="text-align: center; margin-top: 4rem; padding: 2rem; background: var(--white); border-radius: 8px; box-shadow: var(--shadow-soft);">
+            <p class="luxury-text" style="margin-bottom: 1rem;">LANJUTKAN PERJALANAN</p>
+            <a href="3.html" target="_blank" class="btn-back" style="background: var(--emerald-dark); color: var(--gold-light); border: none; padding: 1rem 2.5rem; font-size: 1rem;">
+                BACA BAB III: GURU MENGUASAI MEDIA PEMBELAJARAN <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+            </a>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-logo">GURU MADRASAH</div>
+        <p>Ditulis oleh <strong>Indra Jaya</strong></p>
+        <p>Hubungi Penulis: <a href="mailto:indra75jaya@gmail.com">indra75jaya@gmail.com</a></p>
+        <br>
+        <p style="font-size: 0.8rem; opacity: 0.6;">&copy; 2026 Indra Jaya. Hak Cipta Dilindungi Undang-Undang.</p>
+    </footer>
+
+    <!-- Script untuk Animasi Scroll -->
+    <script>
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
